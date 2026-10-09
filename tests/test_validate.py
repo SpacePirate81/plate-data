@@ -182,7 +182,7 @@ def test_9_16_standing_stroke_set_without_override():
     assert set(loaded.stroke_source.values()) == {"default"}
 
 
-def test_9_16_does_not_apply_pending_standing_set():
+def test_9_16_per_plate_override_wins():
     order = map_order()
     order["aspect"] = "9:16"
     order["aspect_reason"] = "The fake field does not fit horizontally."

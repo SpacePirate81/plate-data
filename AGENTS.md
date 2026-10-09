@@ -62,7 +62,6 @@ Stop the worker. The lead asks Grok². Do not guess.
 - Map plate with no shared bbox, or no center latitude for m/px and nm/px.
 - Orbital or trajectory plate missing frame, view angle, epoch, or units.
 - Canvas missing or not equal to the aspect line, a 9:16 order with no reason, or a named family with no hex.
-- 9:16 with no per-plate stroke override, and Stellar has not confirmed the standing 9:16 set.
 - Filename already used, or the control number is missing.
 - On-demand with no Wil OK, or the first trial with no Wil OK.
 
