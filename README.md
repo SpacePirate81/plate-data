@@ -52,7 +52,7 @@ A stop (missing input, bad JSON, filename already used) exits 2 and prints `STOP
 
 ```bash
 pip install pytest pillow
-PYTHONPATH=src python -m pytest
+PYTHONPATH=src python3 -m pytest
 ```
 
 ## Example
