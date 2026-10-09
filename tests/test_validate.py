@@ -127,13 +127,59 @@ def test_view_angle_phrase_is_not_assumed():
         validate(order)
 
 
-def test_9_16_without_stroke_overrides():
+def test_9_16_standing_stroke_set_without_override():
     order = map_order()
     order["aspect"] = "9:16"
     order["aspect_reason"] = "The fake field does not fit horizontally."
     order["canvas"] = {"width": 2160, "height": 3840}
-    with pytest.raises(PlateError, match="Stroke overrides are required"):
-        validate(order)
+    order["families"] = ["track", "projected", "points", "axes"]
+    order["hexes"] = {
+        "track": "#112233",
+        "projected": "#445566",
+        "points": "#778899",
+        "axes": "#AABBCC",
+    }
+    order["geometry"] = {
+        "track": {
+            "method": "mercator_straight_segments",
+            "inputs": {
+                "fixes": [
+                    {"lon": 0.2, "lat": 0.2},
+                    {"lon": 0.8, "lat": 0.8},
+                ]
+            },
+        },
+        "projected": {
+            "method": "mercator_straight_segments",
+            "inputs": {
+                "fixes": [
+                    {"lon": 0.2, "lat": 0.3},
+                    {"lon": 0.7, "lat": 0.9},
+                ]
+            },
+        },
+        "points": {
+            "method": "mercator_points",
+            "inputs": {"points": [{"lon": 0.4, "lat": 0.4}]},
+        },
+        "axes": {
+            "method": "axis_grid",
+            "inputs": {
+                "lon_interval_deg": 1,
+                "lat_interval_deg": 1,
+                "lon_min": 0,
+                "lon_max": 1,
+                "lat_min": 0,
+                "lat_max": 1,
+            },
+        },
+    }
+    loaded = validate(order)
+    assert loaded.strokes["track"] == {"width": 4}
+    assert loaded.strokes["projected"] == {"width": 3, "dash": 10, "gap": 8}
+    assert loaded.strokes["points"] == {"diameter": 12}
+    assert loaded.strokes["axes"] == {"width": 2}
+    assert set(loaded.stroke_source.values()) == {"default"}
 
 
 def test_9_16_does_not_apply_pending_standing_set():

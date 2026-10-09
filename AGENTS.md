@@ -32,7 +32,8 @@ Hard rules for every Cursor agent on this repo: the Plotting Room lead and every
 - Orbital and trajectory plates: frame, view angle, epoch, and units MUST already be in the brief. If any one is missing, STOP and ask. Do not assume a frame, a view, an epoch, or a unit.
 - Palette: hexes come from the plate brief (brand kit v1, per plate). If a drawn family has no hex in the brief, STOP. Do not pick a color.
 - Default strokes at 3840 wide, unless the brief overrides: track 6 px, projected dotted line 4 px (dash 16 / gap 12), points 18 px diameter, axes/grid 2 px.
-- 9:16 (2160 wide): do not scale the 3840 defaults. Proposed standing set, PENDING Stellar's OK: track 4 px, dotted line 3 px (dash 10 / gap 8), points 12 px, axes/grid 2 px. Until Stellar confirms, the work order MUST cite per-plate overrides or you STOP. After Stellar confirms, the work order may say "standing 9:16 set".
+- 9:16 (2160 wide): do not scale the 3840 defaults.
+- Standing 9:16 set, confirmed by Stellar Oct 8, 2026, 11:37 PM ET: track 4 px, dotted line 3 px (dash 10 / gap 8), points 12 px, axes/grid 2 px. A 9:16 order uses this set unless it cites per-plate overrides.
 - `sidecar.json` MUST contain: the approved numbers as plotted (unchanged), the geometry method and its inputs, the PRT packet ID, the source list, bbox/projection or view parameters, canvas size, and (map plates only) the scale values.
 - Naming: `TOPIC-IMG-MMDD` control number from the work order, layer name after the underscore, revision suffix `-r2`, `-r3`, and so on. Example shape: `TOPIC-IMG-MMDD_track`. MUST NEVER reuse a filename. A revision is a new work order and a new name.
 

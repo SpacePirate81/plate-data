@@ -11,13 +11,23 @@ from plate_data.errors import PlateError
 from plate_data.names import CONTROL_RE, canonical_family
 from plate_data.project import MERCATOR_LIMIT_DEG
 
-# Spec v1 defaults at a 3840-wide canvas. These are not scaled to other widths.
-# The proposed 9:16 standing set is pending Stellar's OK and is not applied.
+# Spec v1 defaults. A width does not scale the other width's set.
+# 2160-wide set confirmed by Stellar Oct 8, 2026, 11:37 PM ET.
 DEFAULT_STROKES_3840 = {
     "track": {"width": 6},
     "projected": {"width": 4, "dash": 16, "gap": 12},
     "points": {"diameter": 18},
     "axes": {"width": 2},
+}
+DEFAULT_STROKES_2160 = {
+    "track": {"width": 4},
+    "projected": {"width": 3, "dash": 10, "gap": 8},
+    "points": {"diameter": 12},
+    "axes": {"width": 2},
+}
+STROKE_DEFAULTS_BY_WIDTH = {
+    3840: DEFAULT_STROKES_3840,
+    2160: DEFAULT_STROKES_2160,
 }
 
 STROKE_FIELDS = {
@@ -475,6 +485,7 @@ def _strokes(data, families, methods, width: int):
     strokes: dict[str, dict] = {}
     source: dict[str, str] = {}
     missing: list[str] = []
+    defaults = STROKE_DEFAULTS_BY_WIDTH.get(width)
     for family in families:
         if family == "basemap" and methods[family] == "mercator_polygons":
             continue
@@ -492,8 +503,8 @@ def _strokes(data, families, methods, width: int):
         if fields is None:
             continue
         given = _stroke_for(raw, family)
-        if width == 3840:
-            resolved = dict(DEFAULT_STROKES_3840[family])
+        if defaults is not None:
+            resolved = dict(defaults[family])
             if isinstance(given, dict):
                 unknown = set(given) - set(fields)
                 if unknown:
@@ -522,9 +533,9 @@ def _strokes(data, families, methods, width: int):
             source[family] = "override"
     if missing:
         raise PlateError(
-            f"STOP: canvas width is {width}, not 3840. "
+            f"STOP: canvas width is {width}. "
             f"Stroke overrides are required for: {', '.join(missing)}. "
-            "The 3840 defaults are not scaled."
+            "The 3840 and 2160 defaults are not scaled to this width."
         )
     return strokes, source
 
