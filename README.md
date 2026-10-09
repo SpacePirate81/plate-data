@@ -25,7 +25,7 @@ Files land in `plates/<CONTROL>/out/`:
 
 Only the families named in the order are drawn. A revision is a new file: `<CONTROL>_track-r2`. The first issue has no `-r1`. If any of those filenames already exists, the renderer stops and does not overwrite it.
 
-The canvas is 3840×2160 when the aspect is blank or `16:9`, and 2160×3840 when the aspect is `9:16` with a one-line reason. At 3840 wide the stroke defaults are track 6 px, dotted line 4 px (dash 16 / gap 12), points 18 px diameter, and axes 2 px. Any other width needs a stroke override for each stroked family, or the renderer stops. Hexes come from the order. There is no default color.
+The canvas is 3840×2160 when the aspect is blank or `16:9`, and 2160×3840 when the aspect is `9:16` with a one-line reason. At 3840 wide the stroke defaults are track 6 px, dotted line 4 px (dash 16 / gap 12), points 18 px diameter, and axes 2 px. At 2160 wide the standing set is track 4 px, dotted line 3 px (dash 10 / gap 8), points 12 px, and axes 2 px. A 9:16 order uses that set unless it cites per-plate overrides. Any other width needs a stroke override for each stroked family, or the renderer stops. Hexes come from the order. There is no default color.
 
 Map plates are Web Mercator (EPSG:3857) on one shared bbox. The sidecar records meters per pixel and nautical miles per pixel at the given center latitude. Orbital and trajectory plates need frame, view angle (`azimuth_deg` and `elevation_deg`), epoch, units, and a window. The renderer stops if any of those, or the canvas, a hex, or a geometry method, is missing.
 
