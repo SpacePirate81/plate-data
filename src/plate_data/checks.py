@@ -199,6 +199,8 @@ def check_canvas_aspect(
     png_sizes: list[tuple[str, tuple[int, int]]],
 ) -> CheckResult:
     name = "canvas matches aspect"
+    if aspect is None or str(aspect).strip() == "":
+        aspect = "16:9"
     try:
         expected = expected_canvas(aspect)
     except PlateError as exc:

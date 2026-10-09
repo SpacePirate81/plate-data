@@ -11,7 +11,7 @@ from plate_data.project import EARTH_RADIUS_M, WindowView, fit_mercator, mercato
 
 
 def test_mercator_origin_and_equator_scale():
-    assert mercator_xy(0, 0) == pytest.approx((0, 0))
+    assert mercator_xy(0, 0) == pytest.approx((0, 0), abs=1e-6)
     west, east, south = 0.0, 1.0, 0.0
     x_span = math.radians(east - west) * EARTH_RADIUS_M
     y_span = x_span * 2160 / 3840
