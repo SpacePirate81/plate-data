@@ -1,0 +1,64 @@
+{
+  "control": "ESCAPADE-IMG-1103",
+  "revision": null,
+  "canvas": {
+    "width": 3840,
+    "height": 2160
+  },
+  "anchors": [
+    {
+      "name": "Blue at epoch",
+      "utc": "2026-Nov-07 10:00:00.0000",
+      "row": 541,
+      "source_line": 542,
+      "source_file": "ESCB-SRC-1103_blue dense 10s rows.csv",
+      "x": 1883.0554,
+      "y": 133.9078
+    },
+    {
+      "name": "first plotted row 08:30:00",
+      "utc": "2026-Nov-07 08:30:00.0000",
+      "row": 1,
+      "source_line": 2,
+      "source_file": "ESCB-SRC-1103_blue dense 10s rows.csv",
+      "x": 2520.2598,
+      "y": 2713.8414
+    },
+    {
+      "name": "last plotted row 11:00:00",
+      "utc": "2026-Nov-07 11:00:00.0000",
+      "row": 901,
+      "source_line": 902,
+      "source_file": "ESCB-SRC-1103_blue dense 10s rows.csv",
+      "x": 8849.0082,
+      "y": -6886.2509
+    },
+    {
+      "name": "join row 09:59:40",
+      "utc": "2026-Nov-07 09:59:40.0000",
+      "row": 539,
+      "source_line": 540,
+      "source_file": "ESCB-SRC-1103_blue dense 10s rows.csv",
+      "x": 1894.0083,
+      "y": 147.398
+    },
+    {
+      "name": "burn start row 09:50:20 (derived)",
+      "utc": "2026-Nov-07 09:50:20.0000",
+      "row": 483,
+      "source_line": 484,
+      "source_file": "ESCB-SRC-1103_blue dense 10s rows.csv",
+      "x": 2121.5481,
+      "y": 562.3067
+    },
+    {
+      "name": "closest-approach row 09:59:30",
+      "utc": "2026-Nov-07 09:59:30.0000",
+      "row": 538,
+      "source_line": 539,
+      "source_file": "ESCB-SRC-1103_blue dense 10s rows.csv",
+      "x": 1899.4035,
+      "y": 154.2208
+    }
+  ]
+}
