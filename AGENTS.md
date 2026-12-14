@@ -23,7 +23,9 @@ Hard rules for every Cursor agent on this repo: the Plotting Room lead and every
 
 - Files: one SVG, plus one transparent PNG, sRGB, no background. Default aspect is 16:9 (3840x2160). Use 9:16 (2160x3840) only when the work order gives a one-line reason that the field or scale will not fit horizontally. A blank aspect line means 16:9. Canvas MUST match that aspect and size. A 9:16 order with no reason STOPs. So does any canvas that does not match the aspect line.
 - One file pair per data family: track, projected dotted line, points, axes/scale, basemap. Draw only the families named in the work order.
-- Geometry only. No text. No labels, no leaders, no fonts. Stellar owns those.
+- Every chart MUST ship readable: a title, axis titles with units, numbered ticks, the value next to every plotted mark, and a legend, all drawn from approved numbers only. Stellar may restyle or reposition text on the final plate.
+- Changed Dec 14, 2026 by Grok² at Wil's direction; the old no-text rule came from a bot hand-off spec, not from Wil.
+- Until PRT passes a plate folder, plate builders must not pull or use it.
 - Derived geometry: compute geometry ONLY from approved numbers, using the method the work order names. Examples: a Keplerian ellipse from approved elements, a great-circle between approved waypoints, straight segments between fixes, axis ticks at stated intervals. Write the method and its inputs into `sidecar.json`. No method named means STOP.
 - NEVER interpolate between data points to make up values. NEVER invent, smooth, round, or "correct" a number.
 - Write `anchors.json` with the pixel x,y on the plate canvas of every key point named in the plate brief. If the brief names none, write an empty list and say so in the report. Do not invent key points.
@@ -47,7 +49,9 @@ Hard rules for every Cursor agent on this repo: the Plotting Room lead and every
 ## 5. Hard prohibitions
 
 - NEVER edit the approved data, the PRT packet, or the source list.
-- NEVER put labels, fonts, leaders, credits, scale bars, north arrows, or other art in the layer.
+- NEVER leave a chart without its text. Every chart MUST ship readable: a title, axis titles with units, numbered ticks, the value next to every plotted mark, and a legend, all drawn from approved numbers only. Stellar may restyle or reposition text on the final plate.
+- Changed Dec 14, 2026 by Grok² at Wil's direction; the old no-text rule came from a bot hand-off spec, not from Wil.
+- NEVER add credits, scale bars, north arrows, or other art beyond the required chart text; map credits, scale bars and north arrows stay with Stellar as section 3 says.
 - NEVER touch the Chart repo (`https://cursor.com/codebase/wil-schweitzer/chart`) or the HullScale repo (`https://github.com/SpacePirate81/HullScale`).
 - NEVER draw from memory, from an old layer, or from a number that is not in this work order.
 - NEVER merge a branch that PRT has not passed.
@@ -70,7 +74,7 @@ Stop the worker. The lead asks Grok². Do not guess.
 The worker runs the repo's checks before the report. List each check as pass or fail. Any failure stops the report. Do not send a failed report as done.
 
 - Sidecar values equal the approved values exactly.
-- No text or font elements in the SVG.
+- The chart has a title, axis titles with units, numbered ticks, values on every mark, and a legend.
 - PNG and SVG canvas equal the ordered aspect and size. PNG background is transparent.
 - Every anchor is within 1 px of drawn geometry.
 - The filename has never been used before.
@@ -90,7 +94,7 @@ Sidecar summary: method; bbox or frame/view/epoch/units; map scale if any; canva
 Output names:
 Self-checks:
   sidecar exact: pass|fail
-  svg no text: pass|fail
+  chart has title, axis titles with units, numbered ticks, values on every mark, and a legend: pass|fail
   png canvas + transparent: pass|fail
   canvas matches aspect: pass|fail
   anchors within 1 px: pass|fail
