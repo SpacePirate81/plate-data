@@ -1,0 +1,2480 @@
+{
+  "work_order_id": "WO-20261214-01",
+  "prt_packet_id": "B23-SYN-1214",
+  "status": "PROVISIONAL: provisional estimate, not a measurement, not a yield",
+  "control": "B23-IMG-1214",
+  "canvas": {
+    "width": 3840,
+    "height": 2160,
+    "aspect": "16:9"
+  },
+  "series_labels": {
+    "A": "280 tf per engine, SpaceX X post, Aug 2024",
+    "B": "250 tf per engine, spacex.com"
+  },
+  "series_weight": "A and B use the same stroke width, the same marker size, and full opacity. Neither series is emphasized.",
+  "sources": [
+    {
+      "id": "B23-SYN-1214",
+      "url": "https://docs.google.com/document/d/1GrxqrY5Sl-DlA7oYXK5KvkpWv5CcM7omoMdE-G4mEM0/edit",
+      "section": "NUMBERS CLEARED FOR GROK BUILD CHARTS (+ RESULTS tables, + Near-field band paragraph)"
+    },
+    {
+      "id": "B23-ACOU-1214_sidecar_v2.json",
+      "sha256": "c2a7f225315be61a14094e7af83f8173f0687e62f7d3a31b51f276fed9db5a8e",
+      "role": "provenance cross-check only; not a plotting source"
+    },
+    {
+      "id": "B23-ACOU-1214_ELARA",
+      "role": "Elara source review named in the work order"
+    },
+    {
+      "id": "Gee et al., Acoustics 2025, p126 (BYU)",
+      "role": "BYU measured Starship launch"
+    },
+    {
+      "id": "Kellison and Casiano 2025 JASA-EL 5(10) 103601",
+      "role": "near-field anchor"
+    }
+  ],
+  "geometry": {
+    "method": "Linear and log10 axis mappings from the plot rectangle and the stated domains; straight segments between the 12 supplied sweep points; discrete markers at supplied marks; rectangles from supplied [low, high] pairs; polar bars from supplied bearing and delta values (angle clockwise from north, radius linear in dB between -6 and +4).",
+    "plot_rectangle_px": {
+      "left": 420.0,
+      "right": 3560.0,
+      "top": 300.0,
+      "bottom": 1740.0
+    },
+    "pixel_rounding": "4 decimal places via the shared formatter; SVG, PNG, anchors, and sidecar use it",
+    "marker": {
+      "diameter_px": 18.0,
+      "A": "circle",
+      "B": "square",
+      "BYU": "diamond",
+      "low": "same shape, hollow, 2 px outline, no fill",
+      "hollow_anchor": "The anchor sits on the outline at the top of the marker, 9 px above mapped_px. mapped_px is the axis mapping of the approved value. Filled markers use the center for both."
+    },
+    "strokes_px": {
+      "sweep": 6.0,
+      "axis": 2.0,
+      "grid_opacity": 0.25,
+      "hollow_outline": 2.0
+    },
+    "domains": {
+      "C1": {
+        "x": "log10 distance, 400 m to 20000 m",
+        "x_ticks_m": [
+          500,
+          1000,
+          2000,
+          5000,
+          10000,
+          15000
+        ],
+        "y": "linear dB, 105 to 155",
+        "y_major_every": 10,
+        "y_minor_every": 5
+      },
+      "C2": {
+        "x": "log10 distance, 400 m to 20000 m",
+        "y": "log10 pressure Pa, 20 to 4000",
+        "y_ticks_Pa": [
+          20,
+          50,
+          100,
+          200,
+          500,
+          1000,
+          2000,
+          4000
+        ]
+      },
+      "C3": {
+        "x": "three categorical slots, evenly spaced, 500 m, 1000 m, 5000 m; not a continuous distance axis",
+        "slot_offset_px": 40.0,
+        "slot_rule": "A is left of the slot center by slot_offset_px; B is right by the same offset",
+        "y": "log10 kg, 1 to 5000",
+        "y_ticks_kg": [
+          1,
+          2,
+          5,
+          10,
+          20,
+          50,
+          100,
+          200,
+          500,
+          1000,
+          2000,
+          5000
+        ]
+      },
+      "C4": {
+        "x": "linear dB, 140 to 175",
+        "x_ticks_every": 5,
+        "y": "three category rows, 80 m, 100 m, 160 m",
+        "bar_thickness_px": 64.0,
+        "bar_gap_px": 32.0,
+        "overall_band_dB": [
+          148,
+          168
+        ]
+      },
+      "C5": {
+        "frame": "plan view, north up, bearing clockwise from north",
+        "center_px": {
+          "x": 1990.0,
+          "y": 1020.0
+        },
+        "radial": "linear dB from -6 to +4",
+        "r_max_px": 660.0,
+        "zero_ring": "0 dB",
+        "spokes_deg": [
+          0,
+          30,
+          60,
+          90,
+          120,
+          150,
+          180,
+          210,
+          240,
+          270,
+          300,
+          330
+        ],
+        "bar_width_px": 16.0,
+        "bar_rule": "from the 0 dB radius to the supplied delta; a 0 delta draws nothing",
+        "mapping": "x = cx + r*sin(bearing); y = cy - r*cos(bearing); r = (delta_dB + 6) / 10 * r_max_px"
+      }
+    }
+  },
+  "text_labels": {
+    "test_time": {
+      "text": "about 4:25 PM ET Dec 11, live-media sourced",
+      "sourcing": "Sourced, live-media; never verified"
+    },
+    "burn": {
+      "text": "about 15 s, inferred from the clip",
+      "sourcing": "inferred; never verified"
+    },
+    "engines": {
+      "text": "33 engines (NSF, Wil's confirmation; not a SpaceX statement)",
+      "sourcing": "Sourced/inferred; never verified"
+    },
+    "camera": {
+      "text": "beyond far-field model range"
+    },
+    "no_measurement": {
+      "text": "No Starship static-fire acoustic measurement was found; the only comparison data are launches."
+    },
+    "model_edge_500m": {
+      "text": "model edge"
+    },
+    "thrust_conflict": {
+      "text": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "legend_hollow_filled": {
+      "text": "hollow mark = low-end assumptions, not a probability; filled mark = central, best estimate under stated assumptions",
+      "charts": "C1, C2"
+    },
+    "inference_inputs": {
+      "text": "Inference: crest factor, installation loss, directivity, efficiency, refraction.",
+      "sourcing": "Inference"
+    }
+  },
+  "elements": {
+    "c1-sweep-A-first": {
+      "chart": "C1",
+      "family": "sweep",
+      "series": "A",
+      "scenario": "central",
+      "role": "first sweep point",
+      "label": "estimate under stated assumptions",
+      "point": {
+        "r_m": 500,
+        "OASPL_dB": 147.9,
+        "x": 599.107,
+        "y": 504.48
+      },
+      "polyline": [
+        {
+          "r_m": 500,
+          "OASPL_dB": 147.9,
+          "x": 599.107,
+          "y": 504.48
+        },
+        {
+          "r_m": 600,
+          "OASPL_dB": 146.3,
+          "x": 745.4481,
+          "y": 550.56
+        },
+        {
+          "r_m": 800,
+          "OASPL_dB": 143.8,
+          "x": 976.3572,
+          "y": 622.56
+        },
+        {
+          "r_m": 1000,
+          "OASPL_dB": 141.8,
+          "x": 1155.4642,
+          "y": 680.16
+        },
+        {
+          "r_m": 1500,
+          "OASPL_dB": 138.2,
+          "x": 1480.9123,
+          "y": 783.84
+        },
+        {
+          "r_m": 2000,
+          "OASPL_dB": 135.5,
+          "x": 1711.8214,
+          "y": 861.6
+        },
+        {
+          "r_m": 3000,
+          "OASPL_dB": 131.7,
+          "x": 2037.2695,
+          "y": 971.04
+        },
+        {
+          "r_m": 5000,
+          "OASPL_dB": 126.7,
+          "x": 2447.2856,
+          "y": 1115.04
+        },
+        {
+          "r_m": 7000,
+          "OASPL_dB": 123.8,
+          "x": 2717.3563,
+          "y": 1198.56
+        },
+        {
+          "r_m": 9000,
+          "OASPL_dB": 121.6,
+          "x": 2919.0748,
+          "y": 1261.92
+        },
+        {
+          "r_m": 12000,
+          "OASPL_dB": 119.1,
+          "x": 3149.9839,
+          "y": 1333.92
+        },
+        {
+          "r_m": 15000,
+          "OASPL_dB": 117.1,
+          "x": 3329.0909,
+          "y": 1391.52
+        }
+      ],
+      "id": "c1-sweep-A-first",
+      "anchor_px": {
+        "x": 599.107,
+        "y": 504.48
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c1-sweep-A-last": {
+      "chart": "C1",
+      "family": "sweep",
+      "series": "A",
+      "scenario": "central",
+      "role": "last sweep point",
+      "label": "estimate under stated assumptions",
+      "point": {
+        "r_m": 15000,
+        "OASPL_dB": 117.1,
+        "x": 3329.0909,
+        "y": 1391.52
+      },
+      "id": "c1-sweep-A-last",
+      "anchor_px": {
+        "x": 3329.0909,
+        "y": 1391.52
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c1-sweep-B-first": {
+      "chart": "C1",
+      "family": "sweep",
+      "series": "B",
+      "scenario": "central",
+      "role": "first sweep point",
+      "label": "estimate under stated assumptions",
+      "point": {
+        "r_m": 500,
+        "OASPL_dB": 147.4,
+        "x": 599.107,
+        "y": 518.88
+      },
+      "polyline": [
+        {
+          "r_m": 500,
+          "OASPL_dB": 147.4,
+          "x": 599.107,
+          "y": 518.88
+        },
+        {
+          "r_m": 600,
+          "OASPL_dB": 145.8,
+          "x": 745.4481,
+          "y": 564.96
+        },
+        {
+          "r_m": 800,
+          "OASPL_dB": 143.3,
+          "x": 976.3572,
+          "y": 636.96
+        },
+        {
+          "r_m": 1000,
+          "OASPL_dB": 141.4,
+          "x": 1155.4642,
+          "y": 691.68
+        },
+        {
+          "r_m": 1500,
+          "OASPL_dB": 137.7,
+          "x": 1480.9123,
+          "y": 798.24
+        },
+        {
+          "r_m": 2000,
+          "OASPL_dB": 135.0,
+          "x": 1711.8214,
+          "y": 876.0
+        },
+        {
+          "r_m": 3000,
+          "OASPL_dB": 131.2,
+          "x": 2037.2695,
+          "y": 985.44
+        },
+        {
+          "r_m": 5000,
+          "OASPL_dB": 126.2,
+          "x": 2447.2856,
+          "y": 1129.44
+        },
+        {
+          "r_m": 7000,
+          "OASPL_dB": 123.3,
+          "x": 2717.3563,
+          "y": 1212.96
+        },
+        {
+          "r_m": 9000,
+          "OASPL_dB": 121.1,
+          "x": 2919.0748,
+          "y": 1276.32
+        },
+        {
+          "r_m": 12000,
+          "OASPL_dB": 118.6,
+          "x": 3149.9839,
+          "y": 1348.32
+        },
+        {
+          "r_m": 15000,
+          "OASPL_dB": 116.6,
+          "x": 3329.0909,
+          "y": 1405.92
+        }
+      ],
+      "id": "c1-sweep-B-first",
+      "anchor_px": {
+        "x": 599.107,
+        "y": 518.88
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c1-sweep-B-last": {
+      "chart": "C1",
+      "family": "sweep",
+      "series": "B",
+      "scenario": "central",
+      "role": "last sweep point",
+      "label": "estimate under stated assumptions",
+      "point": {
+        "r_m": 15000,
+        "OASPL_dB": 116.6,
+        "x": 3329.0909,
+        "y": 1405.92
+      },
+      "id": "c1-sweep-B-last",
+      "anchor_px": {
+        "x": 3329.0909,
+        "y": 1405.92
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c1-mark-A-central-500": {
+      "chart": "C1",
+      "family": "marks",
+      "series": "A",
+      "scenario": "central",
+      "shape": "circle",
+      "filled": true,
+      "r_m": 500,
+      "OASPL_dB": 147.9,
+      "model_edge": true,
+      "mapped_px": {
+        "x": 599.107,
+        "y": 504.48
+      },
+      "labels": [
+        "model edge"
+      ],
+      "id": "c1-mark-A-central-500",
+      "anchor_px": {
+        "x": 599.107,
+        "y": 504.48
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c1-mark-A-central-1000": {
+      "chart": "C1",
+      "family": "marks",
+      "series": "A",
+      "scenario": "central",
+      "shape": "circle",
+      "filled": true,
+      "r_m": 1000,
+      "OASPL_dB": 141.8,
+      "model_edge": false,
+      "mapped_px": {
+        "x": 1155.4642,
+        "y": 680.16
+      },
+      "labels": [],
+      "id": "c1-mark-A-central-1000",
+      "anchor_px": {
+        "x": 1155.4642,
+        "y": 680.16
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c1-mark-A-central-5000": {
+      "chart": "C1",
+      "family": "marks",
+      "series": "A",
+      "scenario": "central",
+      "shape": "circle",
+      "filled": true,
+      "r_m": 5000,
+      "OASPL_dB": 126.7,
+      "model_edge": false,
+      "mapped_px": {
+        "x": 2447.2856,
+        "y": 1115.04
+      },
+      "labels": [],
+      "id": "c1-mark-A-central-5000",
+      "anchor_px": {
+        "x": 2447.2856,
+        "y": 1115.04
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c1-mark-A-low-500": {
+      "chart": "C1",
+      "family": "marks",
+      "series": "A",
+      "scenario": "low",
+      "shape": "circle",
+      "filled": false,
+      "r_m": 500,
+      "OASPL_dB": 136.2,
+      "model_edge": true,
+      "mapped_px": {
+        "x": 599.107,
+        "y": 841.44
+      },
+      "labels": [
+        "model edge",
+        "low-end assumptions, not a probability"
+      ],
+      "id": "c1-mark-A-low-500",
+      "anchor_px": {
+        "x": 599.107,
+        "y": 832.44
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c1-mark-A-low-1000": {
+      "chart": "C1",
+      "family": "marks",
+      "series": "A",
+      "scenario": "low",
+      "shape": "circle",
+      "filled": false,
+      "r_m": 1000,
+      "OASPL_dB": 130.2,
+      "model_edge": false,
+      "mapped_px": {
+        "x": 1155.4642,
+        "y": 1014.24
+      },
+      "labels": [
+        "low-end assumptions, not a probability"
+      ],
+      "id": "c1-mark-A-low-1000",
+      "anchor_px": {
+        "x": 1155.4642,
+        "y": 1005.24
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c1-mark-A-low-5000": {
+      "chart": "C1",
+      "family": "marks",
+      "series": "A",
+      "scenario": "low",
+      "shape": "circle",
+      "filled": false,
+      "r_m": 5000,
+      "OASPL_dB": 113.9,
+      "model_edge": false,
+      "mapped_px": {
+        "x": 2447.2856,
+        "y": 1483.68
+      },
+      "labels": [
+        "low-end assumptions, not a probability"
+      ],
+      "id": "c1-mark-A-low-5000",
+      "anchor_px": {
+        "x": 2447.2856,
+        "y": 1474.68
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c1-mark-B-central-500": {
+      "chart": "C1",
+      "family": "marks",
+      "series": "B",
+      "scenario": "central",
+      "shape": "square",
+      "filled": true,
+      "r_m": 500,
+      "OASPL_dB": 147.4,
+      "model_edge": true,
+      "mapped_px": {
+        "x": 599.107,
+        "y": 518.88
+      },
+      "labels": [
+        "model edge"
+      ],
+      "id": "c1-mark-B-central-500",
+      "anchor_px": {
+        "x": 599.107,
+        "y": 518.88
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c1-mark-B-central-1000": {
+      "chart": "C1",
+      "family": "marks",
+      "series": "B",
+      "scenario": "central",
+      "shape": "square",
+      "filled": true,
+      "r_m": 1000,
+      "OASPL_dB": 141.4,
+      "model_edge": false,
+      "mapped_px": {
+        "x": 1155.4642,
+        "y": 691.68
+      },
+      "labels": [],
+      "id": "c1-mark-B-central-1000",
+      "anchor_px": {
+        "x": 1155.4642,
+        "y": 691.68
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c1-mark-B-central-5000": {
+      "chart": "C1",
+      "family": "marks",
+      "series": "B",
+      "scenario": "central",
+      "shape": "square",
+      "filled": true,
+      "r_m": 5000,
+      "OASPL_dB": 126.2,
+      "model_edge": false,
+      "mapped_px": {
+        "x": 2447.2856,
+        "y": 1129.44
+      },
+      "labels": [],
+      "id": "c1-mark-B-central-5000",
+      "anchor_px": {
+        "x": 2447.2856,
+        "y": 1129.44
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c1-mark-B-low-500": {
+      "chart": "C1",
+      "family": "marks",
+      "series": "B",
+      "scenario": "low",
+      "shape": "square",
+      "filled": false,
+      "r_m": 500,
+      "OASPL_dB": 135.7,
+      "model_edge": true,
+      "mapped_px": {
+        "x": 599.107,
+        "y": 855.84
+      },
+      "labels": [
+        "model edge",
+        "low-end assumptions, not a probability"
+      ],
+      "id": "c1-mark-B-low-500",
+      "anchor_px": {
+        "x": 599.107,
+        "y": 846.84
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c1-mark-B-low-1000": {
+      "chart": "C1",
+      "family": "marks",
+      "series": "B",
+      "scenario": "low",
+      "shape": "square",
+      "filled": false,
+      "r_m": 1000,
+      "OASPL_dB": 129.7,
+      "model_edge": false,
+      "mapped_px": {
+        "x": 1155.4642,
+        "y": 1028.64
+      },
+      "labels": [
+        "low-end assumptions, not a probability"
+      ],
+      "id": "c1-mark-B-low-1000",
+      "anchor_px": {
+        "x": 1155.4642,
+        "y": 1019.64
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c1-mark-B-low-5000": {
+      "chart": "C1",
+      "family": "marks",
+      "series": "B",
+      "scenario": "low",
+      "shape": "square",
+      "filled": false,
+      "r_m": 5000,
+      "OASPL_dB": 113.5,
+      "model_edge": false,
+      "mapped_px": {
+        "x": 2447.2856,
+        "y": 1495.2
+      },
+      "labels": [
+        "low-end assumptions, not a probability"
+      ],
+      "id": "c1-mark-B-low-5000",
+      "anchor_px": {
+        "x": 2447.2856,
+        "y": 1486.2
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c1-mark-BYU-1000": {
+      "chart": "C1",
+      "family": "marks",
+      "series": "BYU",
+      "shape": "diamond",
+      "filled": true,
+      "r_m": 1000,
+      "OASPL_dB": 145.7,
+      "mapped_px": {
+        "x": 1155.4642,
+        "y": 567.84
+      },
+      "label": "measured Starship launch, not a static fire",
+      "source": "Gee et al., Acoustics 2025, p126 (BYU)",
+      "id": "c1-mark-BYU-1000",
+      "anchor_px": {
+        "x": 1155.4642,
+        "y": 567.84
+      }
+    },
+    "c1-mark-BYU-5000": {
+      "chart": "C1",
+      "family": "marks",
+      "series": "BYU",
+      "shape": "diamond",
+      "filled": true,
+      "r_m": 5000,
+      "OASPL_dB": 131.5,
+      "mapped_px": {
+        "x": 2447.2856,
+        "y": 976.8
+      },
+      "label": "measured Starship launch, not a static fire",
+      "source": "Gee et al., Acoustics 2025, p126 (BYU)",
+      "id": "c1-mark-BYU-5000",
+      "anchor_px": {
+        "x": 2447.2856,
+        "y": 976.8
+      }
+    },
+    "c1-mark-BYU-10000": {
+      "chart": "C1",
+      "family": "marks",
+      "series": "BYU",
+      "shape": "diamond",
+      "filled": true,
+      "r_m": 10000,
+      "OASPL_dB": 125.2,
+      "mapped_px": {
+        "x": 3003.6428,
+        "y": 1158.24
+      },
+      "label": "measured Starship launch, not a static fire",
+      "source": "Gee et al., Acoustics 2025, p126 (BYU)",
+      "id": "c1-mark-BYU-10000",
+      "anchor_px": {
+        "x": 3003.6428,
+        "y": 1158.24
+      }
+    },
+    "c2-sweep-A-first": {
+      "chart": "C2",
+      "family": "sweep",
+      "series": "A",
+      "scenario": "central",
+      "role": "first sweep point",
+      "label": "estimate under stated assumptions",
+      "point": {
+        "r_m": 500,
+        "peak_Pa": 2785.4,
+        "x": 599.107,
+        "y": 398.3596
+      },
+      "polyline": [
+        {
+          "r_m": 500,
+          "peak_Pa": 2785.4,
+          "x": 599.107,
+          "y": 398.3596
+        },
+        {
+          "r_m": 600,
+          "peak_Pa": 2320.7,
+          "x": 745.4481,
+          "y": 447.9664
+        },
+        {
+          "r_m": 800,
+          "peak_Pa": 1739.8,
+          "x": 976.3572,
+          "y": 526.2671
+        },
+        {
+          "r_m": 1000,
+          "peak_Pa": 1391.4,
+          "x": 1155.4642,
+          "y": 587.0
+        },
+        {
+          "r_m": 1500,
+          "peak_Pa": 912.2,
+          "x": 1480.9123,
+          "y": 701.7491
+        },
+        {
+          "r_m": 2000,
+          "peak_Pa": 672.9,
+          "x": 1711.8214,
+          "y": 784.4429
+        },
+        {
+          "r_m": 3000,
+          "peak_Pa": 434.0,
+          "x": 2037.2695,
+          "y": 903.6345
+        },
+        {
+          "r_m": 5000,
+          "peak_Pa": 243.8,
+          "x": 2447.2856,
+          "y": 1060.3716
+        },
+        {
+          "r_m": 7000,
+          "peak_Pa": 173.8,
+          "x": 2717.3563,
+          "y": 1152.3551
+        },
+        {
+          "r_m": 9000,
+          "peak_Pa": 134.9,
+          "x": 2919.0748,
+          "y": 1221.2175
+        },
+        {
+          "r_m": 12000,
+          "peak_Pa": 100.9,
+          "x": 3149.9839,
+          "y": 1300.1448
+        },
+        {
+          "r_m": 15000,
+          "peak_Pa": 80.5,
+          "x": 3329.0909,
+          "y": 1361.5335
+        }
+      ],
+      "id": "c2-sweep-A-first",
+      "anchor_px": {
+        "x": 599.107,
+        "y": 398.3596
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked",
+      "labels": [
+        "peak = rms plus an assumed 15 dB crest factor (Inference)"
+      ]
+    },
+    "c2-sweep-A-last": {
+      "chart": "C2",
+      "family": "sweep",
+      "series": "A",
+      "scenario": "central",
+      "role": "last sweep point",
+      "label": "estimate under stated assumptions",
+      "point": {
+        "r_m": 15000,
+        "peak_Pa": 80.5,
+        "x": 3329.0909,
+        "y": 1361.5335
+      },
+      "id": "c2-sweep-A-last",
+      "anchor_px": {
+        "x": 3329.0909,
+        "y": 1361.5335
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked",
+      "labels": [
+        "peak = rms plus an assumed 15 dB crest factor (Inference)"
+      ]
+    },
+    "c2-sweep-B-first": {
+      "chart": "C2",
+      "family": "sweep",
+      "series": "B",
+      "scenario": "central",
+      "role": "first sweep point",
+      "label": "estimate under stated assumptions",
+      "point": {
+        "r_m": 500,
+        "peak_Pa": 2632.0,
+        "x": 599.107,
+        "y": 413.7555
+      },
+      "polyline": [
+        {
+          "r_m": 500,
+          "peak_Pa": 2632.0,
+          "x": 599.107,
+          "y": 413.7555
+        },
+        {
+          "r_m": 600,
+          "peak_Pa": 2192.9,
+          "x": 745.4481,
+          "y": 463.3613
+        },
+        {
+          "r_m": 800,
+          "peak_Pa": 1644.1,
+          "x": 976.3572,
+          "y": 541.6438
+        },
+        {
+          "r_m": 1000,
+          "peak_Pa": 1314.8,
+          "x": 1155.4642,
+          "y": 602.39
+        },
+        {
+          "r_m": 1500,
+          "peak_Pa": 862.0,
+          "x": 1480.9123,
+          "y": 717.1332
+        },
+        {
+          "r_m": 2000,
+          "peak_Pa": 635.8,
+          "x": 1711.8214,
+          "y": 799.8565
+        },
+        {
+          "r_m": 3000,
+          "peak_Pa": 410.1,
+          "x": 2037.2695,
+          "y": 919.0294
+        },
+        {
+          "r_m": 5000,
+          "peak_Pa": 230.4,
+          "x": 2447.2856,
+          "y": 1075.7359
+        },
+        {
+          "r_m": 7000,
+          "peak_Pa": 164.2,
+          "x": 2717.3563,
+          "y": 1167.7979
+        },
+        {
+          "r_m": 9000,
+          "peak_Pa": 127.5,
+          "x": 2919.0748,
+          "y": 1236.5509
+        },
+        {
+          "r_m": 12000,
+          "peak_Pa": 95.3,
+          "x": 3149.9839,
+          "y": 1315.6637
+        },
+        {
+          "r_m": 15000,
+          "peak_Pa": 76.1,
+          "x": 3329.0909,
+          "y": 1376.8102
+        }
+      ],
+      "id": "c2-sweep-B-first",
+      "anchor_px": {
+        "x": 599.107,
+        "y": 413.7555
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked",
+      "labels": [
+        "peak = rms plus an assumed 15 dB crest factor (Inference)"
+      ]
+    },
+    "c2-sweep-B-last": {
+      "chart": "C2",
+      "family": "sweep",
+      "series": "B",
+      "scenario": "central",
+      "role": "last sweep point",
+      "label": "estimate under stated assumptions",
+      "point": {
+        "r_m": 15000,
+        "peak_Pa": 76.1,
+        "x": 3329.0909,
+        "y": 1376.8102
+      },
+      "id": "c2-sweep-B-last",
+      "anchor_px": {
+        "x": 3329.0909,
+        "y": 1376.8102
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked",
+      "labels": [
+        "peak = rms plus an assumed 15 dB crest factor (Inference)"
+      ]
+    },
+    "c2-mark-A-central-500": {
+      "chart": "C2",
+      "family": "marks",
+      "series": "A",
+      "scenario": "central",
+      "shape": "circle",
+      "filled": true,
+      "r_m": 500,
+      "peak_Pa": 2785,
+      "model_edge": true,
+      "mapped_px": {
+        "x": 599.107,
+        "y": 398.3986
+      },
+      "labels": [
+        "model edge",
+        "peak = rms plus an assumed 15 dB crest factor (Inference)"
+      ],
+      "id": "c2-mark-A-central-500",
+      "anchor_px": {
+        "x": 599.107,
+        "y": 398.3986
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c2-mark-A-central-1000": {
+      "chart": "C2",
+      "family": "marks",
+      "series": "A",
+      "scenario": "central",
+      "shape": "circle",
+      "filled": true,
+      "r_m": 1000,
+      "peak_Pa": 1391,
+      "model_edge": false,
+      "mapped_px": {
+        "x": 1155.4642,
+        "y": 587.0781
+      },
+      "labels": [
+        "peak = rms plus an assumed 15 dB crest factor (Inference)"
+      ],
+      "id": "c2-mark-A-central-1000",
+      "anchor_px": {
+        "x": 1155.4642,
+        "y": 587.0781
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c2-mark-A-central-5000": {
+      "chart": "C2",
+      "family": "marks",
+      "series": "A",
+      "scenario": "central",
+      "shape": "circle",
+      "filled": true,
+      "r_m": 5000,
+      "peak_Pa": 244,
+      "model_edge": false,
+      "mapped_px": {
+        "x": 2447.2856,
+        "y": 1060.1487
+      },
+      "labels": [
+        "peak = rms plus an assumed 15 dB crest factor (Inference)"
+      ],
+      "id": "c2-mark-A-central-5000",
+      "anchor_px": {
+        "x": 2447.2856,
+        "y": 1060.1487
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c2-mark-A-low-500": {
+      "chart": "C2",
+      "family": "marks",
+      "series": "A",
+      "scenario": "low",
+      "shape": "circle",
+      "filled": false,
+      "r_m": 500,
+      "peak_Pa": 408,
+      "model_edge": true,
+      "mapped_px": {
+        "x": 599.107,
+        "y": 920.4247
+      },
+      "labels": [
+        "model edge",
+        "low-end assumptions, not a probability",
+        "peak = rms plus an assumed 15 dB crest factor (Inference)"
+      ],
+      "id": "c2-mark-A-low-500",
+      "anchor_px": {
+        "x": 599.107,
+        "y": 911.4247
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c2-mark-A-low-1000": {
+      "chart": "C2",
+      "family": "marks",
+      "series": "A",
+      "scenario": "low",
+      "shape": "circle",
+      "filled": false,
+      "r_m": 1000,
+      "peak_Pa": 204,
+      "model_edge": false,
+      "mapped_px": {
+        "x": 1155.4642,
+        "y": 1108.8112
+      },
+      "labels": [
+        "low-end assumptions, not a probability",
+        "peak = rms plus an assumed 15 dB crest factor (Inference)"
+      ],
+      "id": "c2-mark-A-low-1000",
+      "anchor_px": {
+        "x": 1155.4642,
+        "y": 1099.8112
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c2-mark-A-low-5000": {
+      "chart": "C2",
+      "family": "marks",
+      "series": "A",
+      "scenario": "low",
+      "shape": "circle",
+      "filled": false,
+      "r_m": 5000,
+      "peak_Pa": 31.5,
+      "model_edge": false,
+      "mapped_px": {
+        "x": 2447.2856,
+        "y": 1616.5405
+      },
+      "labels": [
+        "low-end assumptions, not a probability",
+        "peak = rms plus an assumed 15 dB crest factor (Inference)"
+      ],
+      "id": "c2-mark-A-low-5000",
+      "anchor_px": {
+        "x": 2447.2856,
+        "y": 1607.5405
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c2-mark-B-central-500": {
+      "chart": "C2",
+      "family": "marks",
+      "series": "B",
+      "scenario": "central",
+      "shape": "square",
+      "filled": true,
+      "r_m": 500,
+      "peak_Pa": 2632,
+      "model_edge": true,
+      "mapped_px": {
+        "x": 599.107,
+        "y": 413.7555
+      },
+      "labels": [
+        "model edge",
+        "peak = rms plus an assumed 15 dB crest factor (Inference)"
+      ],
+      "id": "c2-mark-B-central-500",
+      "anchor_px": {
+        "x": 599.107,
+        "y": 413.7555
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c2-mark-B-central-1000": {
+      "chart": "C2",
+      "family": "marks",
+      "series": "B",
+      "scenario": "central",
+      "shape": "square",
+      "filled": true,
+      "r_m": 1000,
+      "peak_Pa": 1315,
+      "model_edge": false,
+      "mapped_px": {
+        "x": 1155.4642,
+        "y": 602.3486
+      },
+      "labels": [
+        "peak = rms plus an assumed 15 dB crest factor (Inference)"
+      ],
+      "id": "c2-mark-B-central-1000",
+      "anchor_px": {
+        "x": 1155.4642,
+        "y": 602.3486
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c2-mark-B-central-5000": {
+      "chart": "C2",
+      "family": "marks",
+      "series": "B",
+      "scenario": "central",
+      "shape": "square",
+      "filled": true,
+      "r_m": 5000,
+      "peak_Pa": 230,
+      "model_edge": false,
+      "mapped_px": {
+        "x": 2447.2856,
+        "y": 1076.2082
+      },
+      "labels": [
+        "peak = rms plus an assumed 15 dB crest factor (Inference)"
+      ],
+      "id": "c2-mark-B-central-5000",
+      "anchor_px": {
+        "x": 2447.2856,
+        "y": 1076.2082
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c2-mark-B-low-500": {
+      "chart": "C2",
+      "family": "marks",
+      "series": "B",
+      "scenario": "low",
+      "shape": "square",
+      "filled": false,
+      "r_m": 500,
+      "peak_Pa": 386,
+      "model_edge": true,
+      "mapped_px": {
+        "x": 599.107,
+        "y": 935.4896
+      },
+      "labels": [
+        "model edge",
+        "low-end assumptions, not a probability",
+        "peak = rms plus an assumed 15 dB crest factor (Inference)"
+      ],
+      "id": "c2-mark-B-low-500",
+      "anchor_px": {
+        "x": 599.107,
+        "y": 926.4896
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c2-mark-B-low-1000": {
+      "chart": "C2",
+      "family": "marks",
+      "series": "B",
+      "scenario": "low",
+      "shape": "square",
+      "filled": false,
+      "r_m": 1000,
+      "peak_Pa": 193,
+      "model_edge": false,
+      "mapped_px": {
+        "x": 1155.4642,
+        "y": 1123.8762
+      },
+      "labels": [
+        "low-end assumptions, not a probability",
+        "peak = rms plus an assumed 15 dB crest factor (Inference)"
+      ],
+      "id": "c2-mark-B-low-1000",
+      "anchor_px": {
+        "x": 1155.4642,
+        "y": 1114.8762
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c2-mark-B-low-5000": {
+      "chart": "C2",
+      "family": "marks",
+      "series": "B",
+      "scenario": "low",
+      "shape": "square",
+      "filled": false,
+      "r_m": 5000,
+      "peak_Pa": 29.8,
+      "model_edge": false,
+      "mapped_px": {
+        "x": 2447.2856,
+        "y": 1631.6189
+      },
+      "labels": [
+        "low-end assumptions, not a probability",
+        "peak = rms plus an assumed 15 dB crest factor (Inference)"
+      ],
+      "id": "c2-mark-B-low-5000",
+      "anchor_px": {
+        "x": 2447.2856,
+        "y": 1622.6189
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c3-mark-A-central-500": {
+      "chart": "C3",
+      "family": "marks",
+      "series": "A",
+      "scenario": "central",
+      "shape": "circle",
+      "filled": true,
+      "categorical_slot_m": 500,
+      "r_m": 500,
+      "ground_TNT_kg_doc_cleared": 2400,
+      "charge_label": "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+      "model_edge": true,
+      "mapped_px": {
+        "x": 903.3333,
+        "y": 424.092
+      },
+      "labels": [
+        "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+        "best estimate, wide range",
+        "model edge"
+      ],
+      "id": "c3-mark-A-central-500",
+      "anchor_px": {
+        "x": 903.3333,
+        "y": 424.092
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c3-mark-A-low-500": {
+      "chart": "C3",
+      "family": "marks",
+      "series": "A",
+      "scenario": "low",
+      "shape": "circle",
+      "filled": false,
+      "categorical_slot_m": 500,
+      "r_m": 500,
+      "ground_TNT_kg_doc_cleared": 7.9,
+      "charge_label": "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+      "model_edge": true,
+      "mapped_px": {
+        "x": 903.3333,
+        "y": 1390.556
+      },
+      "labels": [
+        "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+        "low-end assumptions, not a probability",
+        "model edge"
+      ],
+      "id": "c3-mark-A-low-500",
+      "anchor_px": {
+        "x": 903.3333,
+        "y": 1381.556
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c3-mark-B-central-500": {
+      "chart": "C3",
+      "family": "marks",
+      "series": "B",
+      "scenario": "central",
+      "shape": "square",
+      "filled": true,
+      "categorical_slot_m": 500,
+      "r_m": 500,
+      "ground_TNT_kg_doc_cleared": 2000,
+      "charge_label": "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+      "model_edge": true,
+      "mapped_px": {
+        "x": 983.3333,
+        "y": 454.9171
+      },
+      "labels": [
+        "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+        "best estimate, wide range",
+        "model edge"
+      ],
+      "id": "c3-mark-B-central-500",
+      "anchor_px": {
+        "x": 983.3333,
+        "y": 454.9171
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c3-mark-B-low-500": {
+      "chart": "C3",
+      "family": "marks",
+      "series": "B",
+      "scenario": "low",
+      "shape": "square",
+      "filled": false,
+      "categorical_slot_m": 500,
+      "r_m": 500,
+      "ground_TNT_kg_doc_cleared": 6.7,
+      "charge_label": "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+      "model_edge": true,
+      "mapped_px": {
+        "x": 983.3333,
+        "y": 1418.4111
+      },
+      "labels": [
+        "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+        "low-end assumptions, not a probability",
+        "model edge"
+      ],
+      "id": "c3-mark-B-low-500",
+      "anchor_px": {
+        "x": 983.3333,
+        "y": 1409.4111
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c3-mark-A-central-1000": {
+      "chart": "C3",
+      "family": "marks",
+      "series": "A",
+      "scenario": "central",
+      "shape": "circle",
+      "filled": true,
+      "categorical_slot_m": 1000,
+      "r_m": 1000,
+      "ground_TNT_kg_doc_cleared": 2500,
+      "charge_label": "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+      "model_edge": false,
+      "mapped_px": {
+        "x": 1950.0,
+        "y": 417.1902
+      },
+      "labels": [
+        "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+        "best estimate, wide range"
+      ],
+      "id": "c3-mark-A-central-1000",
+      "anchor_px": {
+        "x": 1950.0,
+        "y": 417.1902
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c3-mark-A-low-1000": {
+      "chart": "C3",
+      "family": "marks",
+      "series": "A",
+      "scenario": "low",
+      "shape": "circle",
+      "filled": false,
+      "categorical_slot_m": 1000,
+      "r_m": 1000,
+      "ground_TNT_kg_doc_cleared": 7.9,
+      "charge_label": "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+      "model_edge": false,
+      "mapped_px": {
+        "x": 1950.0,
+        "y": 1390.556
+      },
+      "labels": [
+        "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+        "low-end assumptions, not a probability"
+      ],
+      "id": "c3-mark-A-low-1000",
+      "anchor_px": {
+        "x": 1950.0,
+        "y": 1381.556
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c3-mark-B-central-1000": {
+      "chart": "C3",
+      "family": "marks",
+      "series": "B",
+      "scenario": "central",
+      "shape": "square",
+      "filled": true,
+      "categorical_slot_m": 1000,
+      "r_m": 1000,
+      "ground_TNT_kg_doc_cleared": 2100,
+      "charge_label": "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+      "model_edge": false,
+      "mapped_px": {
+        "x": 2030.0,
+        "y": 446.6681
+      },
+      "labels": [
+        "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+        "best estimate, wide range"
+      ],
+      "id": "c3-mark-B-central-1000",
+      "anchor_px": {
+        "x": 2030.0,
+        "y": 446.6681
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c3-mark-B-low-1000": {
+      "chart": "C3",
+      "family": "marks",
+      "series": "B",
+      "scenario": "low",
+      "shape": "square",
+      "filled": false,
+      "categorical_slot_m": 1000,
+      "r_m": 1000,
+      "ground_TNT_kg_doc_cleared": 6.7,
+      "charge_label": "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+      "model_edge": false,
+      "mapped_px": {
+        "x": 2030.0,
+        "y": 1418.4111
+      },
+      "labels": [
+        "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+        "low-end assumptions, not a probability"
+      ],
+      "id": "c3-mark-B-low-1000",
+      "anchor_px": {
+        "x": 2030.0,
+        "y": 1409.4111
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c3-mark-A-central-5000": {
+      "chart": "C3",
+      "family": "marks",
+      "series": "A",
+      "scenario": "central",
+      "shape": "circle",
+      "filled": true,
+      "categorical_slot_m": 5000,
+      "r_m": 5000,
+      "ground_TNT_kg_doc_cleared": 1700,
+      "charge_label": "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+      "model_edge": false,
+      "mapped_px": {
+        "x": 2996.6667,
+        "y": 482.3941
+      },
+      "labels": [
+        "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+        "best estimate, wide range"
+      ],
+      "id": "c3-mark-A-central-5000",
+      "anchor_px": {
+        "x": 2996.6667,
+        "y": 482.3941
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c3-mark-A-low-5000": {
+      "chart": "C3",
+      "family": "marks",
+      "series": "A",
+      "scenario": "low",
+      "shape": "circle",
+      "filled": false,
+      "categorical_slot_m": 5000,
+      "r_m": 5000,
+      "ground_TNT_kg_doc_cleared": 3.6,
+      "charge_label": "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+      "model_edge": false,
+      "mapped_px": {
+        "x": 2996.6667,
+        "y": 1523.4328
+      },
+      "labels": [
+        "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+        "low-end assumptions, not a probability"
+      ],
+      "id": "c3-mark-A-low-5000",
+      "anchor_px": {
+        "x": 2996.6667,
+        "y": 1514.4328
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c3-mark-B-central-5000": {
+      "chart": "C3",
+      "family": "marks",
+      "series": "B",
+      "scenario": "central",
+      "shape": "square",
+      "filled": true,
+      "categorical_slot_m": 5000,
+      "r_m": 5000,
+      "ground_TNT_kg_doc_cleared": 1400,
+      "charge_label": "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+      "model_edge": false,
+      "mapped_px": {
+        "x": 3076.6667,
+        "y": 515.22
+      },
+      "labels": [
+        "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+        "best estimate, wide range"
+      ],
+      "id": "c3-mark-B-central-5000",
+      "anchor_px": {
+        "x": 3076.6667,
+        "y": 515.22
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c3-mark-B-low-5000": {
+      "chart": "C3",
+      "family": "marks",
+      "series": "B",
+      "scenario": "low",
+      "shape": "square",
+      "filled": false,
+      "categorical_slot_m": 5000,
+      "r_m": 5000,
+      "ground_TNT_kg_doc_cleared": 3.1,
+      "charge_label": "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+      "model_edge": false,
+      "mapped_px": {
+        "x": 3076.6667,
+        "y": 1548.7141
+      },
+      "labels": [
+        "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+        "low-end assumptions, not a probability"
+      ],
+      "id": "c3-mark-B-low-5000",
+      "anchor_px": {
+        "x": 3076.6667,
+        "y": 1539.7141
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c4-band-tl": {
+      "chart": "C4",
+      "family": "band",
+      "role": "overall band corner",
+      "overall_dB": [
+        148,
+        168
+      ],
+      "label": "bounded 148 to 168 dB, anchored to measured SLS Artemis I Mobile Launcher data, not modeled; low confidence; camera distance about 100 m (80 to 160 m) is Inference",
+      "quantity": "rms 1-second level (OASPLmax), NOT peak",
+      "rms_level_label": "rms level",
+      "camera_result": "beyond far-field model range",
+      "id": "c4-band-tl",
+      "anchor_px": {
+        "x": 1137.7143,
+        "y": 300.0
+      }
+    },
+    "c4-band-tr": {
+      "chart": "C4",
+      "family": "band",
+      "role": "overall band corner",
+      "overall_dB": [
+        148,
+        168
+      ],
+      "label": "bounded 148 to 168 dB, anchored to measured SLS Artemis I Mobile Launcher data, not modeled; low confidence; camera distance about 100 m (80 to 160 m) is Inference",
+      "quantity": "rms 1-second level (OASPLmax), NOT peak",
+      "rms_level_label": "rms level",
+      "camera_result": "beyond far-field model range",
+      "id": "c4-band-tr",
+      "anchor_px": {
+        "x": 2932.0,
+        "y": 300.0
+      }
+    },
+    "c4-band-br": {
+      "chart": "C4",
+      "family": "band",
+      "role": "overall band corner",
+      "overall_dB": [
+        148,
+        168
+      ],
+      "label": "bounded 148 to 168 dB, anchored to measured SLS Artemis I Mobile Launcher data, not modeled; low confidence; camera distance about 100 m (80 to 160 m) is Inference",
+      "quantity": "rms 1-second level (OASPLmax), NOT peak",
+      "rms_level_label": "rms level",
+      "camera_result": "beyond far-field model range",
+      "id": "c4-band-br",
+      "anchor_px": {
+        "x": 2932.0,
+        "y": 1740.0
+      }
+    },
+    "c4-band-bl": {
+      "chart": "C4",
+      "family": "band",
+      "role": "overall band corner",
+      "overall_dB": [
+        148,
+        168
+      ],
+      "label": "bounded 148 to 168 dB, anchored to measured SLS Artemis I Mobile Launcher data, not modeled; low confidence; camera distance about 100 m (80 to 160 m) is Inference",
+      "quantity": "rms 1-second level (OASPLmax), NOT peak",
+      "rms_level_label": "rms level",
+      "camera_result": "beyond far-field model range",
+      "id": "c4-band-bl",
+      "anchor_px": {
+        "x": 1137.7143,
+        "y": 1740.0
+      }
+    },
+    "c4-bar-80-A-lo": {
+      "chart": "C4",
+      "family": "band",
+      "series": "A",
+      "role": "bar end",
+      "r_m": 80,
+      "end": "lo",
+      "dB": 154.4,
+      "case_dB": [
+        154.4,
+        168.2
+      ],
+      "label": "rms level",
+      "quantity": "rms 1-second level (OASPLmax), NOT peak",
+      "id": "c4-bar-80-A-lo",
+      "anchor_px": {
+        "x": 1711.8857,
+        "y": 492.0
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c4-bar-80-A-hi": {
+      "chart": "C4",
+      "family": "band",
+      "series": "A",
+      "role": "bar end",
+      "r_m": 80,
+      "end": "hi",
+      "dB": 168.2,
+      "case_dB": [
+        154.4,
+        168.2
+      ],
+      "label": "rms level",
+      "quantity": "rms 1-second level (OASPLmax), NOT peak",
+      "id": "c4-bar-80-A-hi",
+      "anchor_px": {
+        "x": 2949.9429,
+        "y": 492.0
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c4-bar-80-B-lo": {
+      "chart": "C4",
+      "family": "band",
+      "series": "B",
+      "role": "bar end",
+      "r_m": 80,
+      "end": "lo",
+      "dB": 154.4,
+      "case_dB": [
+        154.4,
+        167.7
+      ],
+      "label": "rms level",
+      "quantity": "rms 1-second level (OASPLmax), NOT peak",
+      "id": "c4-bar-80-B-lo",
+      "anchor_px": {
+        "x": 1711.8857,
+        "y": 588.0
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c4-bar-80-B-hi": {
+      "chart": "C4",
+      "family": "band",
+      "series": "B",
+      "role": "bar end",
+      "r_m": 80,
+      "end": "hi",
+      "dB": 167.7,
+      "case_dB": [
+        154.4,
+        167.7
+      ],
+      "label": "rms level",
+      "quantity": "rms 1-second level (OASPLmax), NOT peak",
+      "id": "c4-bar-80-B-hi",
+      "anchor_px": {
+        "x": 2905.0857,
+        "y": 588.0
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c4-bar-100-A-lo": {
+      "chart": "C4",
+      "family": "band",
+      "series": "A",
+      "role": "bar end",
+      "r_m": 100,
+      "end": "lo",
+      "dB": 152.5,
+      "case_dB": [
+        152.5,
+        167.2
+      ],
+      "label": "rms level",
+      "quantity": "rms 1-second level (OASPLmax), NOT peak",
+      "id": "c4-bar-100-A-lo",
+      "anchor_px": {
+        "x": 1541.4286,
+        "y": 972.0
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c4-bar-100-A-hi": {
+      "chart": "C4",
+      "family": "band",
+      "series": "A",
+      "role": "bar end",
+      "r_m": 100,
+      "end": "hi",
+      "dB": 167.2,
+      "case_dB": [
+        152.5,
+        167.2
+      ],
+      "label": "rms level",
+      "quantity": "rms 1-second level (OASPLmax), NOT peak",
+      "id": "c4-bar-100-A-hi",
+      "anchor_px": {
+        "x": 2860.2286,
+        "y": 972.0
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c4-bar-100-B-lo": {
+      "chart": "C4",
+      "family": "band",
+      "series": "B",
+      "role": "bar end",
+      "r_m": 100,
+      "end": "lo",
+      "dB": 152.5,
+      "case_dB": [
+        152.5,
+        166.7
+      ],
+      "label": "rms level",
+      "quantity": "rms 1-second level (OASPLmax), NOT peak",
+      "id": "c4-bar-100-B-lo",
+      "anchor_px": {
+        "x": 1541.4286,
+        "y": 1068.0
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c4-bar-100-B-hi": {
+      "chart": "C4",
+      "family": "band",
+      "series": "B",
+      "role": "bar end",
+      "r_m": 100,
+      "end": "hi",
+      "dB": 166.7,
+      "case_dB": [
+        152.5,
+        166.7
+      ],
+      "label": "rms level",
+      "quantity": "rms 1-second level (OASPLmax), NOT peak",
+      "id": "c4-bar-100-B-hi",
+      "anchor_px": {
+        "x": 2815.3714,
+        "y": 1068.0
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c4-bar-160-A-lo": {
+      "chart": "C4",
+      "family": "band",
+      "series": "A",
+      "role": "bar end",
+      "r_m": 160,
+      "end": "lo",
+      "dB": 148.4,
+      "case_dB": [
+        148.4,
+        165.2
+      ],
+      "label": "rms level",
+      "quantity": "rms 1-second level (OASPLmax), NOT peak",
+      "id": "c4-bar-160-A-lo",
+      "anchor_px": {
+        "x": 1173.6,
+        "y": 1452.0
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c4-bar-160-A-hi": {
+      "chart": "C4",
+      "family": "band",
+      "series": "A",
+      "role": "bar end",
+      "r_m": 160,
+      "end": "hi",
+      "dB": 165.2,
+      "case_dB": [
+        148.4,
+        165.2
+      ],
+      "label": "rms level",
+      "quantity": "rms 1-second level (OASPLmax), NOT peak",
+      "id": "c4-bar-160-A-hi",
+      "anchor_px": {
+        "x": 2680.8,
+        "y": 1452.0
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c4-bar-160-B-lo": {
+      "chart": "C4",
+      "family": "band",
+      "series": "B",
+      "role": "bar end",
+      "r_m": 160,
+      "end": "lo",
+      "dB": 148.4,
+      "case_dB": [
+        148.4,
+        164.7
+      ],
+      "label": "rms level",
+      "quantity": "rms 1-second level (OASPLmax), NOT peak",
+      "id": "c4-bar-160-B-lo",
+      "anchor_px": {
+        "x": 1173.6,
+        "y": 1548.0
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c4-bar-160-B-hi": {
+      "chart": "C4",
+      "family": "band",
+      "series": "B",
+      "role": "bar end",
+      "r_m": 160,
+      "end": "hi",
+      "dB": 164.7,
+      "case_dB": [
+        148.4,
+        164.7
+      ],
+      "label": "rms level",
+      "quantity": "rms 1-second level (OASPLmax), NOT peak",
+      "id": "c4-bar-160-B-hi",
+      "anchor_px": {
+        "x": 2635.9429,
+        "y": 1548.0
+      },
+      "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+    },
+    "c5-dlow-0": {
+      "id": "c5-dlow-0",
+      "chart": "C5",
+      "family": "bars",
+      "bearing_deg": 0,
+      "which": "delta_dB_low",
+      "delta_dB": 0.0,
+      "drawn": false,
+      "reason": "zero-length value draws nothing"
+    },
+    "c5-dhigh-0-at-zero": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at 0 dB",
+      "bearing_deg": 0,
+      "which": "delta_dB_high",
+      "delta_dB": 2.3,
+      "drawn": true,
+      "id": "c5-dhigh-0-at-zero",
+      "anchor_px": {
+        "x": 1990.0,
+        "y": 624.0
+      }
+    },
+    "c5-dhigh-0-at-value": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at delta",
+      "bearing_deg": 0,
+      "which": "delta_dB_high",
+      "delta_dB": 2.3,
+      "drawn": true,
+      "label": "bounds from Inference, not a measured pattern",
+      "id": "c5-dhigh-0-at-value",
+      "anchor_px": {
+        "x": 1990.0,
+        "y": 472.2
+      }
+    },
+    "c5-dlow-30": {
+      "id": "c5-dlow-30",
+      "chart": "C5",
+      "family": "bars",
+      "bearing_deg": 30,
+      "which": "delta_dB_low",
+      "delta_dB": 0.0,
+      "drawn": false,
+      "reason": "zero-length value draws nothing"
+    },
+    "c5-dhigh-30-at-zero": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at 0 dB",
+      "bearing_deg": 30,
+      "which": "delta_dB_high",
+      "delta_dB": 1.0,
+      "drawn": true,
+      "id": "c5-dhigh-30-at-zero",
+      "anchor_px": {
+        "x": 2188.0,
+        "y": 677.0539
+      }
+    },
+    "c5-dhigh-30-at-value": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at delta",
+      "bearing_deg": 30,
+      "which": "delta_dB_high",
+      "delta_dB": 1.0,
+      "drawn": true,
+      "label": "bounds from Inference, not a measured pattern",
+      "id": "c5-dhigh-30-at-value",
+      "anchor_px": {
+        "x": 2221.0,
+        "y": 619.8963
+      }
+    },
+    "c5-dlow-60-at-zero": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at 0 dB",
+      "bearing_deg": 60,
+      "which": "delta_dB_low",
+      "delta_dB": -0.9,
+      "drawn": true,
+      "id": "c5-dlow-60-at-zero",
+      "anchor_px": {
+        "x": 2332.9461,
+        "y": 822.0
+      }
+    },
+    "c5-dlow-60-at-value": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at delta",
+      "bearing_deg": 60,
+      "which": "delta_dB_low",
+      "delta_dB": -0.9,
+      "drawn": true,
+      "label": "bounds from Inference, not a measured pattern",
+      "id": "c5-dlow-60-at-value",
+      "anchor_px": {
+        "x": 2281.5042,
+        "y": 851.7
+      }
+    },
+    "c5-dhigh-60": {
+      "id": "c5-dhigh-60",
+      "chart": "C5",
+      "family": "bars",
+      "bearing_deg": 60,
+      "which": "delta_dB_high",
+      "delta_dB": 0.0,
+      "drawn": false,
+      "reason": "zero-length value draws nothing"
+    },
+    "c5-dlow-90-at-zero": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at 0 dB",
+      "bearing_deg": 90,
+      "which": "delta_dB_low",
+      "delta_dB": -3.2,
+      "drawn": true,
+      "id": "c5-dlow-90-at-zero",
+      "anchor_px": {
+        "x": 2386.0,
+        "y": 1020.0
+      }
+    },
+    "c5-dlow-90-at-value": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at delta",
+      "bearing_deg": 90,
+      "which": "delta_dB_low",
+      "delta_dB": -3.2,
+      "drawn": true,
+      "label": "bounds from Inference, not a measured pattern",
+      "id": "c5-dlow-90-at-value",
+      "anchor_px": {
+        "x": 2174.8,
+        "y": 1020.0
+      }
+    },
+    "c5-dhigh-90": {
+      "id": "c5-dhigh-90",
+      "chart": "C5",
+      "family": "bars",
+      "bearing_deg": 90,
+      "which": "delta_dB_high",
+      "delta_dB": 0.0,
+      "drawn": false,
+      "reason": "zero-length value draws nothing"
+    },
+    "c5-dlow-120-at-zero": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at 0 dB",
+      "bearing_deg": 120,
+      "which": "delta_dB_low",
+      "delta_dB": -4.7,
+      "drawn": true,
+      "id": "c5-dlow-120-at-zero",
+      "anchor_px": {
+        "x": 2332.9461,
+        "y": 1218.0
+      }
+    },
+    "c5-dlow-120-at-value": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at delta",
+      "bearing_deg": 120,
+      "which": "delta_dB_low",
+      "delta_dB": -4.7,
+      "drawn": true,
+      "label": "bounds from Inference, not a measured pattern",
+      "id": "c5-dlow-120-at-value",
+      "anchor_px": {
+        "x": 2064.305,
+        "y": 1062.9
+      }
+    },
+    "c5-dhigh-120": {
+      "id": "c5-dhigh-120",
+      "chart": "C5",
+      "family": "bars",
+      "bearing_deg": 120,
+      "which": "delta_dB_high",
+      "delta_dB": 0.0,
+      "drawn": false,
+      "reason": "zero-length value draws nothing"
+    },
+    "c5-dlow-150-at-zero": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at 0 dB",
+      "bearing_deg": 150,
+      "which": "delta_dB_low",
+      "delta_dB": -4.9,
+      "drawn": true,
+      "id": "c5-dlow-150-at-zero",
+      "anchor_px": {
+        "x": 2188.0,
+        "y": 1362.9461
+      }
+    },
+    "c5-dlow-150-at-value": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at delta",
+      "bearing_deg": 150,
+      "which": "delta_dB_low",
+      "delta_dB": -4.9,
+      "drawn": true,
+      "label": "bounds from Inference, not a measured pattern",
+      "id": "c5-dlow-150-at-value",
+      "anchor_px": {
+        "x": 2026.3,
+        "y": 1082.8734
+      }
+    },
+    "c5-dhigh-150": {
+      "id": "c5-dhigh-150",
+      "chart": "C5",
+      "family": "bars",
+      "bearing_deg": 150,
+      "which": "delta_dB_high",
+      "delta_dB": 0.0,
+      "drawn": false,
+      "reason": "zero-length value draws nothing"
+    },
+    "c5-dlow-180-at-zero": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at 0 dB",
+      "bearing_deg": 180,
+      "which": "delta_dB_low",
+      "delta_dB": -3.8,
+      "drawn": true,
+      "id": "c5-dlow-180-at-zero",
+      "anchor_px": {
+        "x": 1990.0,
+        "y": 1416.0
+      }
+    },
+    "c5-dlow-180-at-value": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at delta",
+      "bearing_deg": 180,
+      "which": "delta_dB_low",
+      "delta_dB": -3.8,
+      "drawn": true,
+      "label": "bounds from Inference, not a measured pattern",
+      "id": "c5-dlow-180-at-value",
+      "anchor_px": {
+        "x": 1990.0,
+        "y": 1165.2
+      }
+    },
+    "c5-dhigh-180": {
+      "id": "c5-dhigh-180",
+      "chart": "C5",
+      "family": "bars",
+      "bearing_deg": 180,
+      "which": "delta_dB_high",
+      "delta_dB": 0.0,
+      "drawn": false,
+      "reason": "zero-length value draws nothing"
+    },
+    "c5-dlow-210-at-zero": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at 0 dB",
+      "bearing_deg": 210,
+      "which": "delta_dB_low",
+      "delta_dB": -1.7,
+      "drawn": true,
+      "id": "c5-dlow-210-at-zero",
+      "anchor_px": {
+        "x": 1792.0,
+        "y": 1362.9461
+      }
+    },
+    "c5-dlow-210-at-value": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at delta",
+      "bearing_deg": 210,
+      "which": "delta_dB_low",
+      "delta_dB": -1.7,
+      "drawn": true,
+      "label": "bounds from Inference, not a measured pattern",
+      "id": "c5-dlow-210-at-value",
+      "anchor_px": {
+        "x": 1848.1,
+        "y": 1265.778
+      }
+    },
+    "c5-dhigh-210": {
+      "id": "c5-dhigh-210",
+      "chart": "C5",
+      "family": "bars",
+      "bearing_deg": 210,
+      "which": "delta_dB_high",
+      "delta_dB": 0.0,
+      "drawn": false,
+      "reason": "zero-length value draws nothing"
+    },
+    "c5-dlow-240": {
+      "id": "c5-dlow-240",
+      "chart": "C5",
+      "family": "bars",
+      "bearing_deg": 240,
+      "which": "delta_dB_low",
+      "delta_dB": 0.0,
+      "drawn": false,
+      "reason": "zero-length value draws nothing"
+    },
+    "c5-dhigh-240-at-zero": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at 0 dB",
+      "bearing_deg": 240,
+      "which": "delta_dB_high",
+      "delta_dB": 0.5,
+      "drawn": true,
+      "id": "c5-dhigh-240-at-zero",
+      "anchor_px": {
+        "x": 1647.0539,
+        "y": 1218.0
+      }
+    },
+    "c5-dhigh-240-at-value": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at delta",
+      "bearing_deg": 240,
+      "which": "delta_dB_high",
+      "delta_dB": 0.5,
+      "drawn": true,
+      "label": "bounds from Inference, not a measured pattern",
+      "id": "c5-dhigh-240-at-value",
+      "anchor_px": {
+        "x": 1618.4751,
+        "y": 1234.5
+      }
+    },
+    "c5-dlow-270": {
+      "id": "c5-dlow-270",
+      "chart": "C5",
+      "family": "bars",
+      "bearing_deg": 270,
+      "which": "delta_dB_low",
+      "delta_dB": 0.0,
+      "drawn": false,
+      "reason": "zero-length value draws nothing"
+    },
+    "c5-dhigh-270-at-zero": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at 0 dB",
+      "bearing_deg": 270,
+      "which": "delta_dB_high",
+      "delta_dB": 1.9,
+      "drawn": true,
+      "id": "c5-dhigh-270-at-zero",
+      "anchor_px": {
+        "x": 1594.0,
+        "y": 1020.0
+      }
+    },
+    "c5-dhigh-270-at-value": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at delta",
+      "bearing_deg": 270,
+      "which": "delta_dB_high",
+      "delta_dB": 1.9,
+      "drawn": true,
+      "label": "bounds from Inference, not a measured pattern",
+      "id": "c5-dhigh-270-at-value",
+      "anchor_px": {
+        "x": 1468.6,
+        "y": 1020.0
+      }
+    },
+    "c5-dlow-300": {
+      "id": "c5-dlow-300",
+      "chart": "C5",
+      "family": "bars",
+      "bearing_deg": 300,
+      "which": "delta_dB_low",
+      "delta_dB": 0.0,
+      "drawn": false,
+      "reason": "zero-length value draws nothing"
+    },
+    "c5-dhigh-300-at-zero": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at 0 dB",
+      "bearing_deg": 300,
+      "which": "delta_dB_high",
+      "delta_dB": 2.8,
+      "drawn": true,
+      "id": "c5-dhigh-300-at-zero",
+      "anchor_px": {
+        "x": 1647.0539,
+        "y": 822.0
+      }
+    },
+    "c5-dhigh-300-at-value": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at delta",
+      "bearing_deg": 300,
+      "which": "delta_dB_high",
+      "delta_dB": 2.8,
+      "drawn": true,
+      "label": "bounds from Inference, not a measured pattern",
+      "id": "c5-dhigh-300-at-value",
+      "anchor_px": {
+        "x": 1487.0124,
+        "y": 729.6
+      }
+    },
+    "c5-dlow-330": {
+      "id": "c5-dlow-330",
+      "chart": "C5",
+      "family": "bars",
+      "bearing_deg": 330,
+      "which": "delta_dB_low",
+      "delta_dB": 0.0,
+      "drawn": false,
+      "reason": "zero-length value draws nothing"
+    },
+    "c5-dhigh-330-at-zero": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at 0 dB",
+      "bearing_deg": 330,
+      "which": "delta_dB_high",
+      "delta_dB": 3.0,
+      "drawn": true,
+      "id": "c5-dhigh-330-at-zero",
+      "anchor_px": {
+        "x": 1792.0,
+        "y": 677.0539
+      }
+    },
+    "c5-dhigh-330-at-value": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "bar end at delta",
+      "bearing_deg": 330,
+      "which": "delta_dB_high",
+      "delta_dB": 3.0,
+      "drawn": true,
+      "label": "bounds from Inference, not a measured pattern",
+      "id": "c5-dhigh-330-at-value",
+      "anchor_px": {
+        "x": 1693.0,
+        "y": 505.5809
+      }
+    },
+    "c5-camera-bearing": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "camera bearing tick",
+      "bearing_deg": 204,
+      "bearing_range_deg": [
+        195,
+        215
+      ],
+      "status": "Inference",
+      "label": "camera bearing about 204 degrees (195 to 215), Inference",
+      "id": "c5-camera-bearing",
+      "anchor_px": {
+        "x": 1713.4191,
+        "y": 1641.2109
+      }
+    },
+    "c5-camera-arc-195": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "camera bearing arc",
+      "bearing_deg": 195,
+      "label": "camera bearing about 204 degrees (195 to 215), Inference",
+      "id": "c5-camera-arc-195",
+      "anchor_px": {
+        "x": 1808.8267,
+        "y": 1696.1481
+      }
+    },
+    "c5-camera-arc-204": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "camera bearing arc",
+      "bearing_deg": 204,
+      "label": "camera bearing about 204 degrees (195 to 215), Inference",
+      "id": "c5-camera-arc-204",
+      "anchor_px": {
+        "x": 1705.2843,
+        "y": 1659.4818
+      }
+    },
+    "c5-camera-arc-215": {
+      "chart": "C5",
+      "family": "bars",
+      "role": "camera bearing arc",
+      "bearing_deg": 215,
+      "label": "camera bearing about 204 degrees (195 to 215), Inference",
+      "id": "c5-camera-arc-215",
+      "anchor_px": {
+        "x": 1588.4965,
+        "y": 1593.4064
+      }
+    },
+    "c5-bounds-label": {
+      "chart": "C5",
+      "family": "axes",
+      "role": "chart label anchor on the 0 dB ring",
+      "label": "bounds from Inference, not a measured pattern",
+      "id": "c5-bounds-label",
+      "anchor_px": {
+        "x": 1990.0,
+        "y": 624.0
+      }
+    }
+  }
+}
