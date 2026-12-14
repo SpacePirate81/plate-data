@@ -1,0 +1,298 @@
+{
+  "control": "EXAMPLE-IMG-0000",
+  "revision": null,
+  "prt_packet_id": "PRT-FAKE-0000",
+  "sources": [
+    "made-up fixture; not a real source"
+  ],
+  "approved_values": {
+    "bbox": [
+      10,
+      20,
+      14,
+      23
+    ],
+    "center_latitude": 21.5,
+    "track_fixes": [
+      {
+        "name": "A",
+        "lon": 10.8,
+        "lat": 20.8
+      },
+      {
+        "name": "B",
+        "lon": 12.0,
+        "lat": 21.6
+      },
+      {
+        "name": "C",
+        "lon": 13.0,
+        "lat": 21.2
+      }
+    ],
+    "projected_fixes": [
+      {
+        "name": "C",
+        "lon": 13.0,
+        "lat": 21.2
+      },
+      {
+        "name": "D",
+        "lon": 13.4,
+        "lat": 22.2
+      }
+    ],
+    "points": [
+      {
+        "name": "A",
+        "lon": 10.8,
+        "lat": 20.8
+      },
+      {
+        "name": "B",
+        "lon": 12.0,
+        "lat": 21.6
+      },
+      {
+        "name": "C",
+        "lon": 13.0,
+        "lat": 21.2
+      },
+      {
+        "name": "D",
+        "lon": 13.4,
+        "lat": 22.2
+      }
+    ],
+    "grid": {
+      "lon_interval_deg": 1,
+      "lat_interval_deg": 0.5,
+      "lon_min": 10,
+      "lon_max": 14,
+      "lat_min": 20,
+      "lat_max": 23
+    },
+    "basemap_ring": [
+      [
+        10.4,
+        20.4
+      ],
+      [
+        12.2,
+        20.3
+      ],
+      [
+        13.5,
+        21.0
+      ],
+      [
+        13.2,
+        22.4
+      ],
+      [
+        11.0,
+        22.6
+      ],
+      [
+        10.3,
+        21.5
+      ]
+    ]
+  },
+  "plate_kind": "map",
+  "canvas": {
+    "width": 3840,
+    "height": 2160
+  },
+  "families": [
+    "basemap",
+    "axes",
+    "track",
+    "projected",
+    "points"
+  ],
+  "geometry": {
+    "basemap": {
+      "method": "mercator_polygons",
+      "inputs": {
+        "rings": [
+          [
+            [
+              10.4,
+              20.4
+            ],
+            [
+              12.2,
+              20.3
+            ],
+            [
+              13.5,
+              21.0
+            ],
+            [
+              13.2,
+              22.4
+            ],
+            [
+              11.0,
+              22.6
+            ],
+            [
+              10.3,
+              21.5
+            ]
+          ]
+        ]
+      },
+      "procedure": "Approved rings are projected to EPSG:3857 and filled. A ring is closed by repeating its first vertex when the input is not already closed. That repeat is not a new approved value."
+    },
+    "axes": {
+      "method": "axis_grid",
+      "inputs": {
+        "lon_interval_deg": 1,
+        "lat_interval_deg": 0.5,
+        "lon_min": 10,
+        "lon_max": 14,
+        "lat_min": 20,
+        "lat_max": 23
+      },
+      "procedure": "Grid lines at start + i * interval across the approved range. The interval and the range are the approved inputs."
+    },
+    "track": {
+      "method": "mercator_straight_segments",
+      "inputs": {
+        "fixes": [
+          {
+            "name": "A",
+            "lon": 10.8,
+            "lat": 20.8
+          },
+          {
+            "name": "B",
+            "lon": 12.0,
+            "lat": 21.6
+          },
+          {
+            "name": "C",
+            "lon": 13.0,
+            "lat": 21.2
+          }
+        ]
+      },
+      "procedure": "Straight segments in EPSG:3857 between the approved fixes, in the given order. Longitude is not wrapped. No positions are added to the approved values."
+    },
+    "projected": {
+      "method": "mercator_straight_segments",
+      "inputs": {
+        "fixes": [
+          {
+            "name": "C",
+            "lon": 13.0,
+            "lat": 21.2
+          },
+          {
+            "name": "D",
+            "lon": 13.4,
+            "lat": 22.2
+          }
+        ]
+      },
+      "procedure": "Straight segments in EPSG:3857 between the approved fixes, in the given order. Longitude is not wrapped. No positions are added to the approved values."
+    },
+    "points": {
+      "method": "mercator_points",
+      "inputs": {
+        "points": [
+          {
+            "name": "A",
+            "lon": 10.8,
+            "lat": 20.8
+          },
+          {
+            "name": "B",
+            "lon": 12.0,
+            "lat": 21.6
+          },
+          {
+            "name": "C",
+            "lon": 13.0,
+            "lat": 21.2
+          },
+          {
+            "name": "D",
+            "lon": 13.4,
+            "lat": 22.2
+          }
+        ]
+      },
+      "procedure": "Each approved point is projected to EPSG:3857 and drawn as a filled circle."
+    }
+  },
+  "strokes_px": {
+    "axes": {
+      "width": 2,
+      "source": "default"
+    },
+    "track": {
+      "width": 6,
+      "source": "default"
+    },
+    "projected": {
+      "width": 4,
+      "dash": 16,
+      "gap": 12,
+      "source": "default"
+    },
+    "points": {
+      "diameter": 18,
+      "source": "default"
+    }
+  },
+  "output_names": [
+    "EXAMPLE-IMG-0000_basemap.svg",
+    "EXAMPLE-IMG-0000_basemap.png",
+    "EXAMPLE-IMG-0000_axes.svg",
+    "EXAMPLE-IMG-0000_axes.png",
+    "EXAMPLE-IMG-0000_track.svg",
+    "EXAMPLE-IMG-0000_track.png",
+    "EXAMPLE-IMG-0000_projected.svg",
+    "EXAMPLE-IMG-0000_projected.png",
+    "EXAMPLE-IMG-0000_points.svg",
+    "EXAMPLE-IMG-0000_points.png",
+    "anchors.json",
+    "sidecar.json"
+  ],
+  "test_data": true,
+  "disclaimer": "FAKE EXAMPLE. Made-up numbers. Not a work order and not a plate.",
+  "projection": "EPSG:3857",
+  "bbox": [
+    10,
+    20,
+    14,
+    23
+  ],
+  "center_latitude": 21.5,
+  "meters_per_pixel": 154.63355214384683,
+  "nautical_miles_per_pixel": 0.08349543852259549,
+  "view_parameters": {
+    "projection": "EPSG:3857",
+    "fit": "uniform",
+    "bbox": [
+      10,
+      20,
+      14,
+      23
+    ],
+    "center_latitude": 21.5,
+    "origin_px": [
+      580.3992670811015,
+      0.0
+    ],
+    "mapped_size_px": [
+      2679.201465837797,
+      2160.0
+    ],
+    "mercator_meters_per_pixel": 166.19801416608064,
+    "formula": "meters_per_pixel = mercator_meters_per_pixel * cos(center_latitude); nautical_miles_per_pixel = meters_per_pixel / 1852"
+  }
+}

@@ -1,0 +1,84 @@
+{
+ "frame": "Earth-centred ecliptic J2000, Blender unit=1000 km",
+ "epoch_utc": "2026-11-07T10:00:00Z",
+ "camera_position_km": [
+  -19816.1,
+  -1021.7,
+  2505.8
+ ],
+ "camera_forward": [
+  0.990804,
+  0.051083,
+  -0.125288
+ ],
+ "camera_up": [
+  0.033561,
+  -0.989839,
+  -0.138175
+ ],
+ "camera_right": [
+  -0.131074,
+  0.1327,
+  -0.982451
+ ],
+ "vertical_fov_deg": 32.0799,
+ "horizontal_fov_deg": 54.1442,
+ "sensor_fit": "VERTICAL",
+ "resolution": [
+  3840,
+  2160
+ ],
+ "clip_km": [
+  1000,
+  2000000
+ ],
+ "gmst_deg": 196.6222,
+ "obliquity_deg": 23.4392911,
+ "earth_radius_km": 6371,
+ "earth_matrix": "Rx(-eps) @ Rz(GMST): Earth-fixed -> ecliptic J2000",
+ "sun_unit": [
+  -0.711619,
+  -0.702565,
+  4.5e-05
+ ],
+ "phase_angle_deg": 42.19,
+ "blue_pixel_xy_depthkm": [
+  1920.0,
+  181.3,
+  20000.0
+ ],
+ "earth_centre_pixel": [
+  1920.0,
+  1691.3,
+  20000.0
+ ],
+ "gold_pixel_xy_depthkm": [
+  3070.9,
+  11687.1,
+  129938.7
+ ],
+ "gold_screen_direction_right_up": [
+  0.1072,
+  -0.9307
+ ],
+ "subsolar_lon_lat_deg": [
+  25.55,
+  -16.23
+ ],
+ "subcamera_lon_lat_deg": [
+  -11.05,
+  5.43
+ ],
+ "blue_glyph_pixel": [
+  1920.0,
+  181.3,
+  20000.0
+ ],
+ "gold_glyph_pixel_xy": [
+  1963.6,
+  2070.0
+ ],
+ "earth_limb_note": "see notes_A.md",
+ "dist_km": 20000.0,
+ "shift_y": 0.28299999237060547
+}

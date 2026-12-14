@@ -1,0 +1,122 @@
+{
+  "test_data": true,
+  "disclaimer": "FAKE EXAMPLE. Made-up numbers. Not a work order and not a plate.",
+  "control": "EXAMPLE-IMG-0000",
+  "aspect": "16:9",
+  "canvas": {"width": 3840, "height": 2160},
+  "plate_kind": "map",
+  "prt_packet_id": "PRT-FAKE-0000",
+  "sources": ["made-up fixture; not a real source"],
+  "families": ["basemap", "axes", "track", "projected", "points"],
+  "hexes": {
+    "basemap": "#E6C35C",
+    "axes": "#5C6B73",
+    "track": "#D64545",
+    "projected": "#3D7EA6",
+    "points": "#1F1A17"
+  },
+  "map": {
+    "bbox": [10, 20, 14, 23],
+    "center_latitude": 21.5,
+    "projection": "EPSG:3857"
+  },
+  "geometry": {
+    "basemap": {
+      "method": "mercator_polygons",
+      "inputs": {
+        "rings": [
+          [
+            [10.4, 20.4],
+            [12.2, 20.3],
+            [13.5, 21.0],
+            [13.2, 22.4],
+            [11.0, 22.6],
+            [10.3, 21.5]
+          ]
+        ]
+      }
+    },
+    "axes": {
+      "method": "axis_grid",
+      "inputs": {
+        "lon_interval_deg": 1,
+        "lat_interval_deg": 0.5,
+        "lon_min": 10,
+        "lon_max": 14,
+        "lat_min": 20,
+        "lat_max": 23
+      }
+    },
+    "track": {
+      "method": "mercator_straight_segments",
+      "inputs": {
+        "fixes": [
+          {"name": "A", "lon": 10.8, "lat": 20.8},
+          {"name": "B", "lon": 12.0, "lat": 21.6},
+          {"name": "C", "lon": 13.0, "lat": 21.2}
+        ]
+      }
+    },
+    "projected": {
+      "method": "mercator_straight_segments",
+      "inputs": {
+        "fixes": [
+          {"name": "C", "lon": 13.0, "lat": 21.2},
+          {"name": "D", "lon": 13.4, "lat": 22.2}
+        ]
+      }
+    },
+    "points": {
+      "method": "mercator_points",
+      "inputs": {
+        "points": [
+          {"name": "A", "lon": 10.8, "lat": 20.8},
+          {"name": "B", "lon": 12.0, "lat": 21.6},
+          {"name": "C", "lon": 13.0, "lat": 21.2},
+          {"name": "D", "lon": 13.4, "lat": 22.2}
+        ]
+      }
+    }
+  },
+  "key_points": [
+    {"name": "A", "lon": 10.8, "lat": 20.8},
+    {"name": "B", "lon": 12.0, "lat": 21.6},
+    {"name": "C", "lon": 13.0, "lat": 21.2},
+    {"name": "D", "lon": 13.4, "lat": 22.2}
+  ],
+  "approved_values": {
+    "bbox": [10, 20, 14, 23],
+    "center_latitude": 21.5,
+    "track_fixes": [
+      {"name": "A", "lon": 10.8, "lat": 20.8},
+      {"name": "B", "lon": 12.0, "lat": 21.6},
+      {"name": "C", "lon": 13.0, "lat": 21.2}
+    ],
+    "projected_fixes": [
+      {"name": "C", "lon": 13.0, "lat": 21.2},
+      {"name": "D", "lon": 13.4, "lat": 22.2}
+    ],
+    "points": [
+      {"name": "A", "lon": 10.8, "lat": 20.8},
+      {"name": "B", "lon": 12.0, "lat": 21.6},
+      {"name": "C", "lon": 13.0, "lat": 21.2},
+      {"name": "D", "lon": 13.4, "lat": 22.2}
+    ],
+    "grid": {
+      "lon_interval_deg": 1,
+      "lat_interval_deg": 0.5,
+      "lon_min": 10,
+      "lon_max": 14,
+      "lat_min": 20,
+      "lat_max": 23
+    },
+    "basemap_ring": [
+      [10.4, 20.4],
+      [12.2, 20.3],
+      [13.5, 21.0],
+      [13.2, 22.4],
+      [11.0, 22.6],
+      [10.3, 21.5]
+    ]
+  }
+}
