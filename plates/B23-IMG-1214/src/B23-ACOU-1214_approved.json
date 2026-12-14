@@ -1,0 +1,393 @@
+{
+ "doc_id": "B23-SYN-1214_b23 static fire pressure wave",
+ "doc_url": "https://docs.google.com/document/d/1GrxqrY5Sl-DlA7oYXK5KvkpWv5CcM7omoMdE-G4mEM0/edit",
+ "doc_section": "NUMBERS CLEARED FOR GROK BUILD CHARTS (+ RESULTS tables, + Near-field band paragraph)",
+ "status_line": "Provisional estimate, not a measurement, not a yield.",
+ "sidecar_source": "B23-ACOU-1214_sidecar_v2.json",
+ "series_labels": {
+  "A": "280 tf per engine, SpaceX X post, Aug 2024",
+  "B": "250 tf per engine, spacex.com"
+ },
+ "far_field_marks": {
+  "A": {
+   "central": [
+    {
+     "r_m": 500,
+     "OASPL_dB": 147.9,
+     "peak_Pa": 2785,
+     "ground_TNT_kg_doc_cleared": 2400,
+     "model_edge": true
+    },
+    {
+     "r_m": 1000,
+     "OASPL_dB": 141.8,
+     "peak_Pa": 1391,
+     "ground_TNT_kg_doc_cleared": 2500,
+     "model_edge": false
+    },
+    {
+     "r_m": 5000,
+     "OASPL_dB": 126.7,
+     "peak_Pa": 244,
+     "ground_TNT_kg_doc_cleared": 1700,
+     "model_edge": false
+    }
+   ],
+   "low": [
+    {
+     "r_m": 500,
+     "OASPL_dB": 136.2,
+     "peak_Pa": 408,
+     "ground_TNT_kg_doc_cleared": 7.9,
+     "model_edge": true
+    },
+    {
+     "r_m": 1000,
+     "OASPL_dB": 130.2,
+     "peak_Pa": 204,
+     "ground_TNT_kg_doc_cleared": 7.9,
+     "model_edge": false
+    },
+    {
+     "r_m": 5000,
+     "OASPL_dB": 113.9,
+     "peak_Pa": 31.5,
+     "ground_TNT_kg_doc_cleared": 3.6,
+     "model_edge": false
+    }
+   ]
+  },
+  "B": {
+   "central": [
+    {
+     "r_m": 500,
+     "OASPL_dB": 147.4,
+     "peak_Pa": 2632,
+     "ground_TNT_kg_doc_cleared": 2000,
+     "model_edge": true
+    },
+    {
+     "r_m": 1000,
+     "OASPL_dB": 141.4,
+     "peak_Pa": 1315,
+     "ground_TNT_kg_doc_cleared": 2100,
+     "model_edge": false
+    },
+    {
+     "r_m": 5000,
+     "OASPL_dB": 126.2,
+     "peak_Pa": 230,
+     "ground_TNT_kg_doc_cleared": 1400,
+     "model_edge": false
+    }
+   ],
+   "low": [
+    {
+     "r_m": 500,
+     "OASPL_dB": 135.7,
+     "peak_Pa": 386,
+     "ground_TNT_kg_doc_cleared": 6.7,
+     "model_edge": true
+    },
+    {
+     "r_m": 1000,
+     "OASPL_dB": 129.7,
+     "peak_Pa": 193,
+     "ground_TNT_kg_doc_cleared": 6.7,
+     "model_edge": false
+    },
+    {
+     "r_m": 5000,
+     "OASPL_dB": 113.5,
+     "peak_Pa": 29.8,
+     "ground_TNT_kg_doc_cleared": 3.1,
+     "model_edge": false
+    }
+   ]
+  }
+ },
+ "far_field_sweep_central": {
+  "A": [
+   {
+    "r_m": 500,
+    "OASPL_dB": 147.9,
+    "peak_Pa": 2785.4
+   },
+   {
+    "r_m": 600,
+    "OASPL_dB": 146.3,
+    "peak_Pa": 2320.7
+   },
+   {
+    "r_m": 800,
+    "OASPL_dB": 143.8,
+    "peak_Pa": 1739.8
+   },
+   {
+    "r_m": 1000,
+    "OASPL_dB": 141.8,
+    "peak_Pa": 1391.4
+   },
+   {
+    "r_m": 1500,
+    "OASPL_dB": 138.2,
+    "peak_Pa": 912.2
+   },
+   {
+    "r_m": 2000,
+    "OASPL_dB": 135.5,
+    "peak_Pa": 672.9
+   },
+   {
+    "r_m": 3000,
+    "OASPL_dB": 131.7,
+    "peak_Pa": 434.0
+   },
+   {
+    "r_m": 5000,
+    "OASPL_dB": 126.7,
+    "peak_Pa": 243.8
+   },
+   {
+    "r_m": 7000,
+    "OASPL_dB": 123.8,
+    "peak_Pa": 173.8
+   },
+   {
+    "r_m": 9000,
+    "OASPL_dB": 121.6,
+    "peak_Pa": 134.9
+   },
+   {
+    "r_m": 12000,
+    "OASPL_dB": 119.1,
+    "peak_Pa": 100.9
+   },
+   {
+    "r_m": 15000,
+    "OASPL_dB": 117.1,
+    "peak_Pa": 80.5
+   }
+  ],
+  "B": [
+   {
+    "r_m": 500,
+    "OASPL_dB": 147.4,
+    "peak_Pa": 2632.0
+   },
+   {
+    "r_m": 600,
+    "OASPL_dB": 145.8,
+    "peak_Pa": 2192.9
+   },
+   {
+    "r_m": 800,
+    "OASPL_dB": 143.3,
+    "peak_Pa": 1644.1
+   },
+   {
+    "r_m": 1000,
+    "OASPL_dB": 141.4,
+    "peak_Pa": 1314.8
+   },
+   {
+    "r_m": 1500,
+    "OASPL_dB": 137.7,
+    "peak_Pa": 862.0
+   },
+   {
+    "r_m": 2000,
+    "OASPL_dB": 135.0,
+    "peak_Pa": 635.8
+   },
+   {
+    "r_m": 3000,
+    "OASPL_dB": 131.2,
+    "peak_Pa": 410.1
+   },
+   {
+    "r_m": 5000,
+    "OASPL_dB": 126.2,
+    "peak_Pa": 230.4
+   },
+   {
+    "r_m": 7000,
+    "OASPL_dB": 123.3,
+    "peak_Pa": 164.2
+   },
+   {
+    "r_m": 9000,
+    "OASPL_dB": 121.1,
+    "peak_Pa": 127.5
+   },
+   {
+    "r_m": 12000,
+    "OASPL_dB": 118.6,
+    "peak_Pa": 95.3
+   },
+   {
+    "r_m": 15000,
+    "OASPL_dB": 116.6,
+    "peak_Pa": 76.1
+   }
+  ]
+ },
+ "equivalent_charge_label_exact": "ground-level TNT: a charge giving the same peak overpressure at this distance, not energy released",
+ "equivalent_charge_label_required_substring": "a charge giving the same peak overpressure at this distance, not energy released",
+ "byu_reference_measured_starship_launch": {
+  "label": "measured Starship launch, not a static fire",
+  "source": "Gee et al., Acoustics 2025, p126 (BYU)",
+  "points": [
+   {
+    "r_m": 1000,
+    "OASPL_dB": 145.7
+   },
+   {
+    "r_m": 5000,
+    "OASPL_dB": 131.5
+   },
+   {
+    "r_m": 10000,
+    "OASPL_dB": 125.2
+   }
+  ]
+ },
+ "near_field_band_rms": {
+  "label": "bounded 148 to 168 dB, anchored to measured SLS Artemis I Mobile Launcher data, not modeled; low confidence; camera distance about 100 m (80 to 160 m) is Inference",
+  "quantity": "rms 1-second level (OASPLmax), NOT peak",
+  "overall_dB": [
+   148,
+   168
+  ],
+  "by_range": [
+   {
+    "r_m": 80,
+    "caseA_dB": [
+     154.4,
+     168.2
+    ],
+    "caseB_dB": [
+     154.4,
+     167.7
+    ],
+    "caseA_rms_Pa": [
+     1050,
+     5141
+    ]
+   },
+   {
+    "r_m": 100,
+    "caseA_dB": [
+     152.5,
+     167.2
+    ],
+    "caseB_dB": [
+     152.5,
+     166.7
+    ],
+    "caseA_rms_Pa": [
+     843,
+     4582
+    ]
+   },
+   {
+    "r_m": 160,
+    "caseA_dB": [
+     148.4,
+     165.2
+    ],
+    "caseB_dB": [
+     148.4,
+     164.7
+    ],
+    "caseA_rms_Pa": [
+     526,
+     3639
+    ]
+   }
+  ]
+ },
+ "refraction_bounds_by_bearing": {
+  "label": "bounds from Inference, not a measured pattern",
+  "bearing_convention": "degrees, bearing of receiver from pad (per Elara REVIEW section 5)",
+  "camera_bearing_deg": {
+   "value": 204,
+   "range": [
+    195,
+    215
+   ],
+   "status": "Inference"
+  },
+  "table": [
+   {
+    "az_deg": 0,
+    "delta_dB_low": 0.0,
+    "delta_dB_high": 2.3
+   },
+   {
+    "az_deg": 30,
+    "delta_dB_low": 0.0,
+    "delta_dB_high": 1.0
+   },
+   {
+    "az_deg": 60,
+    "delta_dB_low": -0.9,
+    "delta_dB_high": 0.0
+   },
+   {
+    "az_deg": 90,
+    "delta_dB_low": -3.2,
+    "delta_dB_high": 0.0
+   },
+   {
+    "az_deg": 120,
+    "delta_dB_low": -4.7,
+    "delta_dB_high": 0.0
+   },
+   {
+    "az_deg": 150,
+    "delta_dB_low": -4.9,
+    "delta_dB_high": 0.0
+   },
+   {
+    "az_deg": 180,
+    "delta_dB_low": -3.8,
+    "delta_dB_high": 0.0
+   },
+   {
+    "az_deg": 210,
+    "delta_dB_low": -1.7,
+    "delta_dB_high": 0.0
+   },
+   {
+    "az_deg": 240,
+    "delta_dB_low": 0.0,
+    "delta_dB_high": 0.5
+   },
+   {
+    "az_deg": 270,
+    "delta_dB_low": 0.0,
+    "delta_dB_high": 1.9
+   },
+   {
+    "az_deg": 300,
+    "delta_dB_low": 0.0,
+    "delta_dB_high": 2.8
+   },
+   {
+    "az_deg": 330,
+    "delta_dB_low": 0.0,
+    "delta_dB_high": 3.0
+   }
+  ]
+ },
+ "text_labels": {
+  "test_time": "about 4:25 PM ET Dec 11, live-media sourced",
+  "burn": "about 15 s, inferred from the clip",
+  "engines": "33 engines (NSF, Wil's confirmation; not a SpaceX statement)",
+  "camera": "beyond far-field model range",
+  "no_measurement": "No Starship static-fire acoustic measurement was found; the only comparison data are launches.",
+  "model_edge_500m": "model edge",
+  "thrust_conflict": "CONFLICT - OPEN: thrust per engine 280 tf vs 250 tf; no winner picked"
+ }
+}

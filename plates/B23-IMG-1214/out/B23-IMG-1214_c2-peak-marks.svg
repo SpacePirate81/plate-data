@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 3840 2160" fill="none" stroke="none">
+<circle cx="599.107" cy="398.3986" r="9" fill="#1F5C99" stroke="none"/>
+<circle cx="1155.4642" cy="587.0781" r="9" fill="#1F5C99" stroke="none"/>
+<circle cx="2447.2856" cy="1060.1487" r="9" fill="#1F5C99" stroke="none"/>
+<circle cx="599.107" cy="920.4247" r="9" fill="none" stroke="#1F5C99" stroke-width="2"/>
+<circle cx="1155.4642" cy="1108.8112" r="9" fill="none" stroke="#1F5C99" stroke-width="2"/>
+<circle cx="2447.2856" cy="1616.5405" r="9" fill="none" stroke="#1F5C99" stroke-width="2"/>
+<rect x="590.107" y="404.7555" width="18" height="18" fill="#8A3FA0" stroke="none"/>
+<rect x="1146.4642" y="593.3486" width="18" height="18" fill="#8A3FA0" stroke="none"/>
+<rect x="2438.2856" y="1067.2082" width="18" height="18" fill="#8A3FA0" stroke="none"/>
+<rect x="590.107" y="926.4896" width="18" height="18" fill="none" stroke="#8A3FA0" stroke-width="2"/>
+<rect x="1146.4642" y="1114.8762" width="18" height="18" fill="none" stroke="#8A3FA0" stroke-width="2"/>
+<rect x="2438.2856" y="1622.6189" width="18" height="18" fill="none" stroke="#8A3FA0" stroke-width="2"/>
+</svg>
